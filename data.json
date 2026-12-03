@@ -8,8 +8,8 @@
             "license": null
         },
         "audio": "audio/psittacula_krameri.mp3",
-        "last_seen": "2026-12-03T12:57:29",
-        "week_count": 256,
+        "last_seen": "2026-12-03T13:15:20",
+        "week_count": 259,
         "v2_confidence": 0.9908,
         "badges": [
             {
@@ -32,11 +32,172 @@
         "local": 5606,
         "residency": "resident",
         "dawn_frac": 0.0213,
-        "dawn_total": 8500,
+        "dawn_total": 8503,
         "v3_top_label": "Psittacula krameri_Rose-ringed Parakeet",
         "v3_top_confidence": 0.9194,
         "perch_top_label": "Psittacula krameri_Rose-ringed Parakeet",
         "perch_top_confidence": 0.5288,
+        "photo": true
+    },
+    {
+        "name": "Spur-winged Lapwing",
+        "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Spur-winged_lapwing_%28Vanellus_spinosus%29_in_flight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Spur-winged_lapwing_%28Vanellus_spinosus%29_in_flight.jpg",
+            "license": null
+        },
+        "audio": "audio/vanellus_spinosus.mp3",
+        "last_seen": "2026-12-03T13:07:09",
+        "week_count": 416,
+        "v2_confidence": 0.9997,
+        "badges": [
+            {
+                "i": "\ud83c\udfe0",
+                "en": "Resident",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
+            },
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
+        "v3_confidence": 0.9488,
+        "perch_confidence": 0.3531,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "Spur-winged Lapwing",
+            "agrees": true
+        },
+        "sci": "Vanellus spinosus",
+        "order": "Charadriiformes",
+        "family": "Charadriidae",
+        "local": 7624,
+        "residency": "resident",
+        "dawn_frac": 0.0932,
+        "dawn_total": 17114,
+        "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
+        "v3_top_confidence": 0.9488,
+        "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
+        "perch_top_confidence": 0.3531,
+        "photo": true
+    },
+    {
+        "name": "House Crow",
+        "he_name": "\u05e2\u05d5\u05e8\u05d1 \u05d4\u05d5\u05d3\u05d9",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Corvus_splendens.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Corvus_splendens.jpg",
+            "license": null
+        },
+        "audio": "audio/corvus_splendens.mp3",
+        "last_seen": "2026-12-03T13:07:01",
+        "week_count": 1,
+        "v2_confidence": 0.7852,
+        "badges": [
+            {
+                "i": "\ud83d\udc8e",
+                "en": "Rare",
+                "he": "\u05e0\u05d3\u05d9\u05e8\u05d4"
+            }
+        ],
+        "v3_confidence": 0.1225,
+        "perch_confidence": 0,
+        "v3_agrees": false,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Corvus splendens",
+        "order": "Passeriformes",
+        "family": "Corvidae",
+        "local": 0,
+        "residency": "",
+        "dawn_frac": 0.3333,
+        "dawn_total": 3,
+        "v3_top_label": "Corvus corone_Carrion Crow",
+        "v3_top_confidence": 0.3934,
+        "perch_top_label": "Garrulus glandarius_Eurasian Jay",
+        "perch_top_confidence": 0.2859,
+        "photo": true
+    },
+    {
+        "name": "Palestine Sunbird",
+        "he_name": "\u05e6\u05d5\u05e4\u05d9\u05ea \u05d1\u05d5\u05d4\u05e7\u05ea",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Palestine_sunbird_%28Cinnyris_osea_osea%29_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Palestine_sunbird_%28Cinnyris_osea_osea%29_male.jpg",
+            "license": null
+        },
+        "audio": "audio/cinnyris_osea.mp3",
+        "last_seen": "2026-12-03T13:01:52",
+        "week_count": 30,
+        "v2_confidence": 0.9523,
+        "badges": [
+            {
+                "i": "\ud83c\udfe0",
+                "en": "Resident",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
+            }
+        ],
+        "v3_confidence": 0.5097,
+        "perch_confidence": 0,
+        "v3_agrees": true,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Cinnyris osea",
+        "order": "Passeriformes",
+        "family": "Nectariniidae",
+        "local": 5583,
+        "residency": "resident",
+        "dawn_frac": 0,
+        "dawn_total": 119,
+        "v3_top_label": "Cinnyris osea_Palestine Sunbird",
+        "v3_top_confidence": 0.5097,
+        "perch_top_label": "Hippolais icterina_Icterine Warbler",
+        "perch_top_confidence": 0.1406,
+        "photo": true
+    },
+    {
+        "name": "Rock Sparrow",
+        "he_name": "\u05d1\u05d0\u05e8\u05d9\u05ea \u05d4\u05d4\u05e8\u05d9\u05dd",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2017-05-02_Petronia_petronia%2C_Monestir_d%27Avellanes%2C_Catalunya_07.jpg/3840px-2017-05-02_Petronia_petronia%2C_Monestir_d%27Avellanes%2C_Catalunya_07.jpg",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:2017-05-02_Petronia_petronia%2C_Monestir_d%27Avellanes%2C_Catalunya_07.jpg",
+            "license": null
+        },
+        "audio": "audio/petronia_petronia.mp3",
+        "last_seen": "2026-12-03T13:00:52",
+        "week_count": 1,
+        "v2_confidence": 0.8787,
+        "badges": [
+            {
+                "i": "\u2753",
+                "en": "Low confidence",
+                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
+            },
+            {
+                "i": "\ud83d\udc8e",
+                "en": "Rare",
+                "he": "\u05e0\u05d3\u05d9\u05e8\u05d4"
+            }
+        ],
+        "v3_confidence": 0.0067,
+        "perch_confidence": 0,
+        "v3_agrees": false,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Petronia petronia",
+        "order": "Passeriformes",
+        "family": "Passeridae",
+        "local": 2,
+        "residency": "",
+        "dawn_frac": 0.1667,
+        "dawn_total": 6,
+        "v3_top_label": "Crotophaga sulcirostris_Groove-billed Ani",
+        "v3_top_confidence": 0.3575,
+        "perch_top_label": "Spilopelia senegalensis_Laughing Dove",
+        "perch_top_confidence": 0.0596,
         "photo": true
     },
     {
@@ -166,51 +327,6 @@
         "v3_top_confidence": 0.7107,
         "perch_top_label": "Himantopus himantopus_Black-winged Stilt",
         "perch_top_confidence": 0.1366,
-        "photo": true
-    },
-    {
-        "name": "Spur-winged Lapwing",
-        "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Spur-winged_lapwing_%28Vanellus_spinosus%29_in_flight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Spur-winged_lapwing_%28Vanellus_spinosus%29_in_flight.jpg",
-            "license": null
-        },
-        "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-03T11:47:33",
-        "week_count": 414,
-        "v2_confidence": 0.9997,
-        "badges": [
-            {
-                "i": "\ud83c\udfe0",
-                "en": "Resident",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
-            },
-            {
-                "i": "\ud83c\udf0a",
-                "en": "Waterbird",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
-            }
-        ],
-        "v3_confidence": 0.9488,
-        "perch_confidence": 0.3531,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Spur-winged Lapwing",
-            "agrees": true
-        },
-        "sci": "Vanellus spinosus",
-        "order": "Charadriiformes",
-        "family": "Charadriidae",
-        "local": 7624,
-        "residency": "resident",
-        "dawn_frac": 0.0932,
-        "dawn_total": 17112,
-        "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
-        "v3_top_confidence": 0.9488,
-        "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
-        "perch_top_confidence": 0.3531,
         "photo": true
     },
     {
@@ -805,43 +921,6 @@
         "v3_top_confidence": 0.9605,
         "perch_top_label": "Garrulus glandarius_Eurasian Jay",
         "perch_top_confidence": 0.943,
-        "photo": true
-    },
-    {
-        "name": "Palestine Sunbird",
-        "he_name": "\u05e6\u05d5\u05e4\u05d9\u05ea \u05d1\u05d5\u05d4\u05e7\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Palestine_sunbird_%28Cinnyris_osea_osea%29_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Palestine_sunbird_%28Cinnyris_osea_osea%29_male.jpg",
-            "license": null
-        },
-        "audio": "audio/cinnyris_osea.mp3",
-        "last_seen": "2026-12-02T13:07:31",
-        "week_count": 20,
-        "v2_confidence": 0.9523,
-        "badges": [
-            {
-                "i": "\ud83c\udfe0",
-                "en": "Resident",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
-            }
-        ],
-        "v3_confidence": 0.5097,
-        "perch_confidence": 0,
-        "v3_agrees": true,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Cinnyris osea",
-        "order": "Passeriformes",
-        "family": "Nectariniidae",
-        "local": 5583,
-        "residency": "resident",
-        "dawn_frac": 0,
-        "dawn_total": 109,
-        "v3_top_label": "Cinnyris osea_Palestine Sunbird",
-        "v3_top_confidence": 0.5097,
-        "perch_top_label": "Hippolais icterina_Icterine Warbler",
-        "perch_top_confidence": 0.1406,
         "photo": true
     },
     {
@@ -4519,43 +4598,6 @@
         "photo": true
     },
     {
-        "name": "House Crow",
-        "he_name": "\u05e2\u05d5\u05e8\u05d1 \u05d4\u05d5\u05d3\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Corvus_splendens.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Corvus_splendens.jpg",
-            "license": null
-        },
-        "audio": "audio/corvus_splendens.mp3",
-        "last_seen": "2026-11-06T08:37:47",
-        "week_count": 0,
-        "v2_confidence": 0.7852,
-        "badges": [
-            {
-                "i": "\ud83d\udc8e",
-                "en": "Rare",
-                "he": "\u05e0\u05d3\u05d9\u05e8\u05d4"
-            }
-        ],
-        "v3_confidence": 0.1225,
-        "perch_confidence": 0,
-        "v3_agrees": false,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Corvus splendens",
-        "order": "Passeriformes",
-        "family": "Corvidae",
-        "local": 0,
-        "residency": "",
-        "dawn_frac": 0.5,
-        "dawn_total": 2,
-        "v3_top_label": "Corvus corone_Carrion Crow",
-        "v3_top_confidence": 0.3934,
-        "perch_top_label": "Garrulus glandarius_Eurasian Jay",
-        "perch_top_confidence": 0.2859,
-        "photo": true
-    },
-    {
         "name": "Corn Crake",
         "he_name": "\u05de\u05dc\u05db\u05d9\u05e9\u05dc\u05d9\u05d5 \u05d7\u05dc\u05d5\u05d3\u05d9",
         "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ruisr%C3%A4%C3%A4kk%C3%A4.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -6167,48 +6209,6 @@
         "v3_top_confidence": 0.2807,
         "perch_top_label": "Hirundo rustica_Barn Swallow",
         "perch_top_confidence": 0.1057,
-        "photo": true
-    },
-    {
-        "name": "Rock Sparrow",
-        "he_name": "\u05d1\u05d0\u05e8\u05d9\u05ea \u05d4\u05d4\u05e8\u05d9\u05dd",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2017-05-02_Petronia_petronia%2C_Monestir_d%27Avellanes%2C_Catalunya_07.jpg/3840px-2017-05-02_Petronia_petronia%2C_Monestir_d%27Avellanes%2C_Catalunya_07.jpg",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:2017-05-02_Petronia_petronia%2C_Monestir_d%27Avellanes%2C_Catalunya_07.jpg",
-            "license": null
-        },
-        "audio": "audio/petronia_petronia.mp3",
-        "last_seen": "2026-08-29T08:52:41",
-        "week_count": 0,
-        "v2_confidence": 0.8787,
-        "badges": [
-            {
-                "i": "\u2753",
-                "en": "Low confidence",
-                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
-            },
-            {
-                "i": "\ud83d\udc8e",
-                "en": "Rare",
-                "he": "\u05e0\u05d3\u05d9\u05e8\u05d4"
-            }
-        ],
-        "v3_confidence": 0.0067,
-        "perch_confidence": 0,
-        "v3_agrees": false,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Petronia petronia",
-        "order": "Passeriformes",
-        "family": "Passeridae",
-        "local": 2,
-        "residency": "",
-        "dawn_frac": 0.2,
-        "dawn_total": 5,
-        "v3_top_label": "Crotophaga sulcirostris_Groove-billed Ani",
-        "v3_top_confidence": 0.3575,
-        "perch_top_label": "Spilopelia senegalensis_Laughing Dove",
-        "perch_top_confidence": 0.0596,
         "photo": true
     },
     {
