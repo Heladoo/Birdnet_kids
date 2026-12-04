@@ -8,8 +8,8 @@
             "license": null
         },
         "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-04T01:30:35",
-        "week_count": 367,
+        "last_seen": "2026-12-04T02:41:15",
+        "week_count": 369,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -37,11 +37,58 @@
         "local": 7624,
         "residency": "resident",
         "dawn_frac": 0.093,
-        "dawn_total": 17144,
+        "dawn_total": 17146,
         "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "v3_top_confidence": 0.9488,
         "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "perch_top_confidence": 0.3531,
+        "photo": true
+    },
+    {
+        "name": "Black-bellied Plover",
+        "he_name": "\u05d7\u05d5\u05e4\u05d6\u05d9 \u05de\u05e0\u05d5\u05de\u05e8",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Breeding_plumage_Black-bellied_plover_%28Pluvialis_squatarola%29_Great_Bay_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png/3840px-Breeding_plumage_Black-bellied_plover_%28Pluvialis_squatarola%29_Great_Bay_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Breeding_plumage_Black-bellied_plover_%28Pluvialis_squatarola%29_Great_Bay_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png",
+            "license": null
+        },
+        "audio": "audio/pluvialis_squatarola.mp3",
+        "last_seen": "2026-12-04T02:33:00",
+        "week_count": 1,
+        "v2_confidence": 0.8594,
+        "badges": [
+            {
+                "i": "\u2753",
+                "en": "Low confidence",
+                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
+            },
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            },
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
+        "v3_confidence": 0.0936,
+        "perch_confidence": 0,
+        "v3_agrees": false,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Pluvialis squatarola",
+        "order": "Charadriiformes",
+        "family": "Charadriidae",
+        "local": 41,
+        "residency": "migrant",
+        "dawn_frac": 0,
+        "dawn_total": 3,
+        "v3_top_label": "Sayornis saya_Say's Phoebe",
+        "v3_top_confidence": 0.4029,
+        "perch_top_label": "Halcyon smyrnensis_White-throated Kingfisher",
+        "perch_top_confidence": 0.0626,
         "photo": true
     },
     {
@@ -5769,53 +5816,6 @@
         "v3_top_confidence": 0.4581,
         "perch_top_label": "Chroicocephalus ridibundus_Black-headed Gull",
         "perch_top_confidence": 0.0529,
-        "photo": true
-    },
-    {
-        "name": "Black-bellied Plover",
-        "he_name": "\u05d7\u05d5\u05e4\u05d6\u05d9 \u05de\u05e0\u05d5\u05de\u05e8",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Breeding_plumage_Black-bellied_plover_%28Pluvialis_squatarola%29_Great_Bay_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png/3840px-Breeding_plumage_Black-bellied_plover_%28Pluvialis_squatarola%29_Great_Bay_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Breeding_plumage_Black-bellied_plover_%28Pluvialis_squatarola%29_Great_Bay_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png",
-            "license": null
-        },
-        "audio": "audio/pluvialis_squatarola.mp3",
-        "last_seen": "2026-09-30T22:05:39",
-        "week_count": 0,
-        "v2_confidence": 0.7979,
-        "badges": [
-            {
-                "i": "\u2753",
-                "en": "Low confidence",
-                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
-            },
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            },
-            {
-                "i": "\ud83c\udf0a",
-                "en": "Waterbird",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
-            }
-        ],
-        "v3_confidence": 0.0936,
-        "perch_confidence": 0,
-        "v3_agrees": false,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Pluvialis squatarola",
-        "order": "Charadriiformes",
-        "family": "Charadriidae",
-        "local": 41,
-        "residency": "migrant",
-        "dawn_frac": 0,
-        "dawn_total": 2,
-        "v3_top_label": "Sayornis saya_Say's Phoebe",
-        "v3_top_confidence": 0.4029,
-        "perch_top_label": "Halcyon smyrnensis_White-throated Kingfisher",
-        "perch_top_confidence": 0.0626,
         "photo": true
     },
     {
