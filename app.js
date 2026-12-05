@@ -104,6 +104,11 @@ function makeCard(data) {
   photo.className = 'photo';
 
   const img = document.createElement('img');
+  // Lazy: on a slow phone only the photos near the screen download.
+  img.loading = 'lazy';
+  img.decoding = 'async';
+  img.width = 480;
+  img.height = 480;
   img.src = data.image || 'bird-placeholder.svg';
   img.alt = data.name;
   img.addEventListener('error', () => {

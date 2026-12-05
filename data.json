@@ -1,15 +1,135 @@
 [
     {
+        "name": "White Wagtail",
+        "he_name": "\u05e0\u05d7\u05dc\u05d9\u05d0\u05dc\u05d9 \u05dc\u05d1\u05df",
+        "image": "img/motacilla_alba-48fa0224.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:20180415_015_Winterswijk_Witte_kwikstaart_%2840785272624%29.jpg",
+            "license": null
+        },
+        "audio": "audio/motacilla_alba.mp3",
+        "last_seen": "2026-12-05T15:16:09",
+        "week_count": 169,
+        "v2_confidence": 0.9981,
+        "badges": [
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            }
+        ],
+        "v3_confidence": 0.9372,
+        "perch_confidence": 0.4765,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "White Wagtail",
+            "agrees": true
+        },
+        "sci": "Motacilla alba",
+        "order": "Passeriformes",
+        "family": "Motacillidae",
+        "local": 6392,
+        "residency": "migrant",
+        "dawn_frac": 0.0696,
+        "dawn_total": 3550,
+        "v3_top_label": "Motacilla alba_White Wagtail",
+        "v3_top_confidence": 0.9372,
+        "perch_top_label": "Motacilla alba_White Wagtail",
+        "perch_top_confidence": 0.4765,
+        "photo": true
+    },
+    {
+        "name": "Common Chiffchaff",
+        "he_name": "\u05e2\u05dc\u05d5\u05d5\u05d9\u05ea \u05d7\u05d5\u05e8\u05e3",
+        "image": "img/phylloscopus_collybita-912a179a.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Common_Chiffchaff_2025_04_04_01.jpg",
+            "license": null
+        },
+        "audio": "audio/phylloscopus_collybita.mp3",
+        "last_seen": "2026-12-05T15:09:09",
+        "week_count": 353,
+        "v2_confidence": 0.9969,
+        "badges": [
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            }
+        ],
+        "v3_confidence": 0.886,
+        "perch_confidence": 0.9336,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "Common Chiffchaff",
+            "agrees": true
+        },
+        "sci": "Phylloscopus collybita",
+        "order": "Passeriformes",
+        "family": "Phylloscopidae",
+        "local": 4039,
+        "residency": "migrant",
+        "dawn_frac": 0.0743,
+        "dawn_total": 1185,
+        "v3_top_label": "Phylloscopus collybita_Common Chiffchaff",
+        "v3_top_confidence": 0.886,
+        "perch_top_label": "Phylloscopus collybita_Common Chiffchaff",
+        "perch_top_confidence": 0.9336,
+        "photo": true
+    },
+    {
+        "name": "Rose-ringed Parakeet",
+        "he_name": "\u05d3\u05e8\u05e8\u05d4 \u05de\u05e6\u05d5\u05d9\u05d4",
+        "image": "img/psittacula_krameri-48aabae1.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:African_Rose-ringed_Parakeet%2C_Tendaba%2C_Gambia_1.jpg",
+            "license": null
+        },
+        "audio": "audio/psittacula_krameri.mp3",
+        "last_seen": "2026-12-05T15:07:44",
+        "week_count": 230,
+        "v2_confidence": 0.9908,
+        "badges": [
+            {
+                "i": "\ud83c\udfe0",
+                "en": "Resident",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
+            }
+        ],
+        "v3_confidence": 0.9194,
+        "perch_confidence": 0.5288,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "Rose-ringed Parakeet",
+            "agrees": true
+        },
+        "sci": "Psittacula krameri",
+        "order": "Psittaciformes",
+        "family": "Psittacidae",
+        "local": 5606,
+        "residency": "resident",
+        "dawn_frac": 0.0211,
+        "dawn_total": 8565,
+        "v3_top_label": "Psittacula krameri_Rose-ringed Parakeet",
+        "v3_top_confidence": 0.9194,
+        "perch_top_label": "Psittacula krameri_Rose-ringed Parakeet",
+        "perch_top_confidence": 0.5288,
+        "photo": true
+    },
+    {
         "name": "Spur-winged Lapwing",
         "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Spur-winged_lapwing_%28Vanellus_spinosus%29_in_flight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/vanellus_spinosus-549a8d95.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Spur-winged_lapwing_%28Vanellus_spinosus%29_in_flight.jpg",
             "license": null
         },
         "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-05T14:58:41",
-        "week_count": 490,
+        "last_seen": "2026-12-05T15:01:07",
+        "week_count": 494,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -37,7 +157,7 @@
         "local": 7624,
         "residency": "resident",
         "dawn_frac": 0.0933,
-        "dawn_total": 17312,
+        "dawn_total": 17316,
         "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "v3_top_confidence": 0.9488,
         "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
@@ -47,7 +167,7 @@
     {
         "name": "Common Tern",
         "he_name": "\u05e9\u05d7\u05e4\u05d9\u05ea \u05d9\u05dd",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/2014-05-18_Sterna_hirundo%2C_Killingworth_Lake%2C_Northumberland_02.jpg/1280px-2014-05-18_Sterna_hirundo%2C_Killingworth_Lake%2C_Northumberland_02.jpg",
+        "image": "img/sterna_hirundo-8cd47e59.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:2014-05-18_Sterna_hirundo%2C_Killingworth_Lake%2C_Northumberland_02.jpg",
             "license": "CC BY-SA 4.0"
@@ -92,89 +212,9 @@
         "photo": true
     },
     {
-        "name": "Common Chiffchaff",
-        "he_name": "\u05e2\u05dc\u05d5\u05d5\u05d9\u05ea \u05d7\u05d5\u05e8\u05e3",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Common_Chiffchaff_2025_04_04_01.jpg/3840px-Common_Chiffchaff_2025_04_04_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Common_Chiffchaff_2025_04_04_01.jpg",
-            "license": null
-        },
-        "audio": "audio/phylloscopus_collybita.mp3",
-        "last_seen": "2026-12-05T14:48:07",
-        "week_count": 352,
-        "v2_confidence": 0.9969,
-        "badges": [
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            }
-        ],
-        "v3_confidence": 0.886,
-        "perch_confidence": 0.9336,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Common Chiffchaff",
-            "agrees": true
-        },
-        "sci": "Phylloscopus collybita",
-        "order": "Passeriformes",
-        "family": "Phylloscopidae",
-        "local": 4039,
-        "residency": "migrant",
-        "dawn_frac": 0.0743,
-        "dawn_total": 1184,
-        "v3_top_label": "Phylloscopus collybita_Common Chiffchaff",
-        "v3_top_confidence": 0.886,
-        "perch_top_label": "Phylloscopus collybita_Common Chiffchaff",
-        "perch_top_confidence": 0.9336,
-        "photo": true
-    },
-    {
-        "name": "Rose-ringed Parakeet",
-        "he_name": "\u05d3\u05e8\u05e8\u05d4 \u05de\u05e6\u05d5\u05d9\u05d4",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/African_Rose-ringed_Parakeet%2C_Tendaba%2C_Gambia_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:African_Rose-ringed_Parakeet%2C_Tendaba%2C_Gambia_1.jpg",
-            "license": null
-        },
-        "audio": "audio/psittacula_krameri.mp3",
-        "last_seen": "2026-12-05T14:43:14",
-        "week_count": 224,
-        "v2_confidence": 0.9908,
-        "badges": [
-            {
-                "i": "\ud83c\udfe0",
-                "en": "Resident",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
-            }
-        ],
-        "v3_confidence": 0.9194,
-        "perch_confidence": 0.5288,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Rose-ringed Parakeet",
-            "agrees": true
-        },
-        "sci": "Psittacula krameri",
-        "order": "Psittaciformes",
-        "family": "Psittacidae",
-        "local": 5606,
-        "residency": "resident",
-        "dawn_frac": 0.0211,
-        "dawn_total": 8559,
-        "v3_top_label": "Psittacula krameri_Rose-ringed Parakeet",
-        "v3_top_confidence": 0.9194,
-        "perch_top_label": "Psittacula krameri_Rose-ringed Parakeet",
-        "perch_top_confidence": 0.5288,
-        "photo": true
-    },
-    {
         "name": "White-throated Kingfisher",
         "he_name": "\u05e9\u05dc\u05d3\u05d2 \u05dc\u05d1\u05df-\u05d7\u05d6\u05d4",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/White-throated_kingfisher_%28Halcyon_smyrnensis%29_Galle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/halcyon_smyrnensis-a7984500.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:White-throated_kingfisher_%28Halcyon_smyrnensis%29_Galle.jpg",
             "license": null
@@ -214,7 +254,7 @@
     {
         "name": "European Pied Flycatcher",
         "he_name": "\u05d7\u05d8\u05e4\u05d9\u05ea \u05e9\u05d7\u05d5\u05e8\u05ea-\u05e2\u05d5\u05e8\u05e3",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Ficedula_hypoleuca_-Wood_of_Cree_Nature_Reserve%2C_Scotland_-male-8a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/ficedula_hypoleuca-032ffbc9.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Ficedula_hypoleuca_-Wood_of_Cree_Nature_Reserve%2C_Scotland_-male-8a.jpg",
             "license": null
@@ -254,7 +294,7 @@
     {
         "name": "Little Grebe",
         "he_name": "\u05d8\u05d1\u05dc\u05df \u05d2\u05de\u05d3\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Little_grebe_Zwergtaucher.jpg/1920px-Little_grebe_Zwergtaucher.jpg",
+        "image": "img/tachybaptus_ruficollis-f63261b6.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Little_grebe_Zwergtaucher.jpg",
             "license": null
@@ -297,49 +337,9 @@
         "photo": true
     },
     {
-        "name": "White Wagtail",
-        "he_name": "\u05e0\u05d7\u05dc\u05d9\u05d0\u05dc\u05d9 \u05dc\u05d1\u05df",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/20180415_015_Winterswijk_Witte_kwikstaart_%2840785272624%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:20180415_015_Winterswijk_Witte_kwikstaart_%2840785272624%29.jpg",
-            "license": null
-        },
-        "audio": "audio/motacilla_alba.mp3",
-        "last_seen": "2026-12-05T10:24:05",
-        "week_count": 168,
-        "v2_confidence": 0.9981,
-        "badges": [
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            }
-        ],
-        "v3_confidence": 0.9372,
-        "perch_confidence": 0.4765,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "White Wagtail",
-            "agrees": true
-        },
-        "sci": "Motacilla alba",
-        "order": "Passeriformes",
-        "family": "Motacillidae",
-        "local": 6392,
-        "residency": "migrant",
-        "dawn_frac": 0.0696,
-        "dawn_total": 3549,
-        "v3_top_label": "Motacilla alba_White Wagtail",
-        "v3_top_confidence": 0.9372,
-        "perch_top_label": "Motacilla alba_White Wagtail",
-        "perch_top_confidence": 0.4765,
-        "photo": true
-    },
-    {
         "name": "Palestine Sunbird",
         "he_name": "\u05e6\u05d5\u05e4\u05d9\u05ea \u05d1\u05d5\u05d4\u05e7\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Palestine_sunbird_%28Cinnyris_osea_osea%29_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/cinnyris_osea-78d3e69b.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Palestine_sunbird_%28Cinnyris_osea_osea%29_male.jpg",
             "license": null
@@ -376,7 +376,7 @@
     {
         "name": "Common Redstart",
         "he_name": "\u05d7\u05db\u05dc\u05d9\u05dc\u05d9\u05ea \u05e2\u05e6\u05d9\u05dd",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Phoenicurus_phoenicurus_08%28js%29%2C_Lodz_%28Poland%29.jpg/1280px-Phoenicurus_phoenicurus_08%28js%29%2C_Lodz_%28Poland%29.jpg",
+        "image": "img/phoenicurus_phoenicurus-82ff595a.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Phoenicurus_phoenicurus_08%28js%29%2C_Lodz_%28Poland%29.jpg",
             "license": "CC BY-SA 3.0"
@@ -418,7 +418,7 @@
     {
         "name": "Green Sandpiper",
         "he_name": "\u05d1\u05d9\u05e6\u05e0\u05d9\u05ea \u05e9\u05d7\u05d5\u05e8\u05ea-\u05db\u05e0\u05e3",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Green_sandpiper_%28Tringa_ochropus%29.jpg/1280px-Green_sandpiper_%28Tringa_ochropus%29.jpg",
+        "image": "img/tringa_ochropus-fb6df383.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Green_sandpiper_%28Tringa_ochropus%29.jpg",
             "license": "CC BY-SA 4.0"
@@ -463,7 +463,7 @@
     {
         "name": "Great Reed Warbler",
         "he_name": "\u05e7\u05e0\u05d9\u05ea \u05d0\u05d9\u05e8\u05d5\u05e4\u05d9\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Drosselrohrs%C3%A4nger_Great_reed_warbler.jpg/1280px-Drosselrohrs%C3%A4nger_Great_reed_warbler.jpg",
+        "image": "img/acrocephalus_arundinaceus-ec556bc3.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Drosselrohrs%C3%A4nger_Great_reed_warbler.jpg",
             "license": "CC BY-SA 2.5"
@@ -500,7 +500,7 @@
     {
         "name": "Black Redstart",
         "he_name": "\u05d7\u05db\u05dc\u05d9\u05dc\u05d9\u05ea \u05e1\u05dc\u05e2\u05d9\u05dd",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Hausrotschwanz_Brutpflege_2006-05-21-05.jpg/1280px-Hausrotschwanz_Brutpflege_2006-05-21-05.jpg",
+        "image": "img/phoenicurus_ochruros-47e01544.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Hausrotschwanz_Brutpflege_2006-05-21-05.jpg",
             "license": "CC BY-SA 3.0"
@@ -545,7 +545,7 @@
     {
         "name": "European Stonechat",
         "he_name": "\u05d3\u05d5\u05d7\u05dc \u05e9\u05d7\u05d5\u05e8-\u05d2\u05e8\u05d5\u05df",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Stonechat_%28Saxicola_rubicola%29_male%2C_Beaulieu%2C_Hampshire.jpg/1280px-Stonechat_%28Saxicola_rubicola%29_male%2C_Beaulieu%2C_Hampshire.jpg",
+        "image": "img/saxicola_rubicola-9085576a.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Stonechat_%28Saxicola_rubicola%29_male%2C_Beaulieu%2C_Hampshire.jpg",
             "license": "CC BY-SA 4.0"
@@ -587,7 +587,7 @@
     {
         "name": "Eurasian Thick-knee",
         "he_name": "\u05db\u05e8\u05d5\u05d5\u05df \u05de\u05e6\u05d5\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Burhinus_oedicnemus_insularum_Lanzarote_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/burhinus_oedicnemus-53b7cc2f.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Burhinus_oedicnemus_insularum_Lanzarote_1.jpg",
             "license": null
@@ -627,7 +627,7 @@
     {
         "name": "Bearded Reedling",
         "he_name": "\u05e9\u05e4\u05de\u05ea\u05df",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/%D0%92%D1%83%D1%81%D0%B0%D1%87_8066.jpg/3840px-%D0%92%D1%83%D1%81%D0%B0%D1%87_8066.jpg",
+        "image": "img/panurus_biarmicus-f1f75fe0.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%83%D1%81%D0%B0%D1%87_8066.jpg",
             "license": null
@@ -667,7 +667,7 @@
     {
         "name": "Tawny Owl",
         "he_name": "\u05dc\u05d9\u05dc\u05d9\u05ea \u05de\u05e6\u05d5\u05d9\u05d4",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Strix_aluco_3_%28Martin_Mecnarowski%29.jpg",
+        "image": "img/strix_aluco-b81a66d3.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Strix_aluco_3_%28Martin_Mecnarowski%29.jpg",
             "license": "CC BY-SA 3.0"
@@ -719,7 +719,7 @@
     {
         "name": "Wood Sandpiper",
         "he_name": "\u05d1\u05d9\u05e6\u05e0\u05d9\u05ea \u05de\u05e0\u05d5\u05de\u05e8\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Wood_Sandpiper_Safari_Park.jpg/1280px-Wood_Sandpiper_Safari_Park.jpg",
+        "image": "img/tringa_glareola-223dbbd4.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Wood_Sandpiper_Safari_Park.jpg",
             "license": "CC BY-SA 4.0"
@@ -764,7 +764,7 @@
     {
         "name": "Common Myna",
         "he_name": "\u05de\u05d9\u05d9\u05e0\u05d4 \u05de\u05e6\u05d5\u05d9\u05d4",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Acridotheres_tristis00.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/acridotheres_tristis-deee2d0e.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Acridotheres_tristis00.jpg",
             "license": null
@@ -804,7 +804,7 @@
     {
         "name": "Crested Lark",
         "he_name": "\u05e2\u05e4\u05e8\u05d5\u05e0\u05d9 \u05de\u05e6\u05d5\u05d9\u05e5",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Cochevis_hupp%C3%A9_Gbollat.jpg/3840px-Cochevis_hupp%C3%A9_Gbollat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "image": "img/galerida_cristata-5bedea5b.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Cochevis_hupp%C3%A9_Gbollat.jpg",
             "license": null
@@ -844,7 +844,7 @@
     {
         "name": "Great Tit",
         "he_name": "\u05d9\u05e8\u05d2\u05d6\u05d9 \u05de\u05e6\u05d5\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Great_tit_%28Parus_major%29%2C_Parc_du_Rouge-Cloitre%2C_For%C3%AAt_de_Soignes%2C_Brussels_%2826194636951%29.jpg/3840px-Great_tit_%28Parus_major%29%2C_Parc_du_Rouge-Cloitre%2C_For%C3%AAt_de_Soignes%2C_Brussels_%2826194636951%29.jpg",
+        "image": "img/parus_major-ab639b8e.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Great_tit_%28Parus_major%29%2C_Parc_du_Rouge-Cloitre%2C_For%C3%AAt_de_Soignes%2C_Brussels_%2826194636951%29.jpg",
             "license": null
@@ -884,7 +884,7 @@
     {
         "name": "Common Chaffinch",
         "he_name": "\u05e4\u05e8\u05d5\u05e9 \u05de\u05e6\u05d5\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Male_Chaffinch_-_Fringilla_coelebs.jpg/1280px-Male_Chaffinch_-_Fringilla_coelebs.jpg",
+        "image": "img/fringilla_coelebs-5687704c.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Male_Chaffinch_-_Fringilla_coelebs.jpg",
             "license": "CC BY 2.0"
@@ -924,7 +924,7 @@
     {
         "name": "Rock Sparrow",
         "he_name": "\u05d1\u05d0\u05e8\u05d9\u05ea \u05d4\u05d4\u05e8\u05d9\u05dd",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2017-05-02_Petronia_petronia%2C_Monestir_d%27Avellanes%2C_Catalunya_07.jpg/3840px-2017-05-02_Petronia_petronia%2C_Monestir_d%27Avellanes%2C_Catalunya_07.jpg",
+        "image": "img/petronia_petronia-51874eaa.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:2017-05-02_Petronia_petronia%2C_Monestir_d%27Avellanes%2C_Catalunya_07.jpg",
             "license": null
@@ -966,7 +966,7 @@
     {
         "name": "Eurasian Wryneck",
         "he_name": "\u05e1\u05d1\u05e8\u05d0\u05e9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Jynx_torquilla_%D0%BA%D1%80%D1%83%D1%82%D0%B8%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0.jpg/1280px-Jynx_torquilla_%D0%BA%D1%80%D1%83%D1%82%D0%B8%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0.jpg",
+        "image": "img/jynx_torquilla-b627bd9b.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Jynx_torquilla_%D0%BA%D1%80%D1%83%D1%82%D0%B8%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0.jpg",
             "license": "CC BY-SA 4.0"
@@ -1006,7 +1006,7 @@
     {
         "name": "Spotted Crake",
         "he_name": "\u05d1\u05e8\u05d5\u05d3\u05d9\u05ea \u05d2\u05d3\u05d5\u05dc\u05d4 \u05de\u05e0\u05d5\u05e7\u05d3\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/Spotted_crake_%28Porzana_porzana%29_%286830876880%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/porzana_porzana-866219a9.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Spotted_crake_%28Porzana_porzana%29_%286830876880%29.jpg",
             "license": null
@@ -1046,7 +1046,7 @@
     {
         "name": "Water Pipit",
         "he_name": null,
-        "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Anthus_spinoletta_-_Water_Pipit%2C_Kahramanmara%C5%9F_2016-11-18_01-10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/anthus_spinoletta-427407bf.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Anthus_spinoletta_-_Water_Pipit%2C_Kahramanmara%C5%9F_2016-11-18_01-10.jpg",
             "license": null
@@ -1077,7 +1077,7 @@
     {
         "name": "Gray Wagtail",
         "he_name": "\u05e0\u05d7\u05dc\u05d9\u05d0\u05dc\u05d9 \u05d6\u05e0\u05d1\u05ea\u05df",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Gebirgsstelze_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald.jpg/3840px-Gebirgsstelze_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "image": "img/motacilla_cinerea-4b51e63f.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Gebirgsstelze_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald.jpg",
             "license": null
@@ -1117,7 +1117,7 @@
     {
         "name": "Black-bellied Plover",
         "he_name": "\u05d7\u05d5\u05e4\u05d6\u05d9 \u05de\u05e0\u05d5\u05de\u05e8",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Breeding_plumage_Black-bellied_plover_%28Pluvialis_squatarola%29_Great_Bay_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png/3840px-Breeding_plumage_Black-bellied_plover_%28Pluvialis_squatarola%29_Great_Bay_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png",
+        "image": "img/pluvialis_squatarola-175b25dc.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Breeding_plumage_Black-bellied_plover_%28Pluvialis_squatarola%29_Great_Bay_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png",
             "license": null
@@ -1164,7 +1164,7 @@
     {
         "name": "Barn Owl",
         "he_name": "\u05ea\u05e0\u05e9\u05de\u05ea \u05dc\u05d1\u05e0\u05d4",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Barn_Owl%2C_Lancashire.jpg",
+        "image": "img/tyto_alba-4eeb8142.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Barn_Owl%2C_Lancashire.jpg",
             "license": "CC BY 2.0"
@@ -1214,7 +1214,7 @@
     {
         "name": "Gadwall",
         "he_name": "\u05d1\u05e8\u05d5\u05d5\u05d6 \u05d0\u05e4\u05d5\u05e8",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Gadwall-Anas-strepera.jpg/3840px-Gadwall-Anas-strepera.jpg",
+        "image": "img/mareca_strepera-ddbc2d93.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Gadwall-Anas-strepera.jpg",
             "license": null
@@ -1256,7 +1256,7 @@
     {
         "name": "Green-winged Teal",
         "he_name": "\u05e9\u05e8\u05e9\u05d9\u05e8 \u05de\u05e6\u05d5\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Eurasian_teal_%28Anas_crecca%29_Photograph_by_Shantanu_Kuveskar.jpg",
+        "image": "img/anas_crecca-e2d119e3.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Eurasian_teal_%28Anas_crecca%29_Photograph_by_Shantanu_Kuveskar.jpg",
             "license": "CC BY-SA 4.0"
@@ -1301,7 +1301,7 @@
     {
         "name": "Eurasian Kestrel",
         "he_name": "\u05d1\u05d6 \u05de\u05e6\u05d5\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Common_kestrel_falco_tinnunculus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/falco_tinnunculus-adb5a630.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Common_kestrel_falco_tinnunculus.jpg",
             "license": null
@@ -1346,7 +1346,7 @@
     {
         "name": "Merlin",
         "he_name": "\u05d1\u05d6 \u05d2\u05de\u05d3\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Merlin_in_Prospect_Park_%2863386%29.jpg/1280px-Merlin_in_Prospect_Park_%2863386%29.jpg",
+        "image": "img/falco_columbarius-b0f1a6f7.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Merlin_in_Prospect_Park_%2863386%29.jpg",
             "license": "CC BY-SA 4.0"
@@ -1388,7 +1388,7 @@
     {
         "name": "Eurasian Jay",
         "he_name": "\u05e2\u05d5\u05e8\u05d1\u05e0\u05d9 \u05e9\u05d7\u05d5\u05e8-\u05db\u05d9\u05e4\u05d4",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Garrulus_glandarius_1_Luc_Viatour.jpg/1280px-Garrulus_glandarius_1_Luc_Viatour.jpg",
+        "image": "img/garrulus_glandarius-c2bab21b.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg",
             "license": "CC BY-SA 3.0"
@@ -1428,7 +1428,7 @@
     {
         "name": "Common Greenshank",
         "he_name": "\u05d1\u05d9\u05e6\u05e0\u05d9\u05ea \u05d9\u05e8\u05d5\u05e7\u05ea-\u05e8\u05d2\u05dc",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Common-Greenshank.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/tringa_nebularia-6a1a9ded.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Common-Greenshank.jpg",
             "license": null
@@ -1473,7 +1473,7 @@
     {
         "name": "Eurasian Moorhen",
         "he_name": "\u05e1\u05d5\u05e4\u05d9\u05ea \u05de\u05e6\u05d5\u05d9\u05d4",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Common_moorhen_%28Gallinula_chloropus%29_France.jpg/3840px-Common_moorhen_%28Gallinula_chloropus%29_France.jpg",
+        "image": "img/gallinula_chloropus-5cedd209.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Common_moorhen_%28Gallinula_chloropus%29_France.jpg",
             "license": null
@@ -1518,7 +1518,7 @@
     {
         "name": "Eurasian Hoopoe",
         "he_name": "\u05d3\u05d5\u05db\u05d9\u05e4\u05ea \u05de\u05e6\u05d5\u05d9\u05d4",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Israel._Eurasian_Hoopoe_%286497645007%29.jpg/3840px-Israel._Eurasian_Hoopoe_%286497645007%29.jpg",
+        "image": "img/upupa_epops-6ec28d94.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Israel._Eurasian_Hoopoe_%286497645007%29.jpg",
             "license": null
@@ -1558,7 +1558,7 @@
     {
         "name": "House Crow",
         "he_name": "\u05e2\u05d5\u05e8\u05d1 \u05d4\u05d5\u05d3\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Corvus_splendens.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/corvus_splendens-39cc78e1.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Corvus_splendens.jpg",
             "license": null
@@ -1595,7 +1595,7 @@
     {
         "name": "Common Buzzard",
         "he_name": "\u05e2\u05e7\u05d1 \u05d7\u05d5\u05e8\u05e3",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Steppe_buzzard_%28Buteo_buteo_vulpinus%29.jpg/1280px-Steppe_buzzard_%28Buteo_buteo_vulpinus%29.jpg",
+        "image": "img/buteo_buteo-6dc86703.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Steppe_buzzard_%28Buteo_buteo_vulpinus%29.jpg",
             "license": "CC BY-SA 4.0"
@@ -1642,7 +1642,7 @@
     {
         "name": "Black-winged Stilt",
         "he_name": "\u05ea\u05de\u05d9\u05e8\u05d5\u05df \u05de\u05e6\u05d5\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Black-winged_stilt_%28Himantopus_himantopus%29_Pearaing.jpg/1280px-Black-winged_stilt_%28Himantopus_himantopus%29_Pearaing.jpg",
+        "image": "img/himantopus_himantopus-96e0c841.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Black-winged_stilt_%28Himantopus_himantopus%29_Pearaing.jpg",
             "license": "CC BY-SA 4.0"
@@ -1684,7 +1684,7 @@
     {
         "name": "Little Owl",
         "he_name": "\u05db\u05d5\u05e1 \u05d4\u05d7\u05d5\u05e8\u05d1\u05d5\u05ea",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D1%8B%D0%B9_%D1%81%D1%8B%D1%87._%D0%A1%D0%BE%D0%B2%D0%B0_%D0%B2_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD%D0%B5_%D1%83%D1%80%D0%BE%D1%87%D0%B8%D1%89%D0%B0_%D0%91%D0%BE%D0%B7%D0%B6%D1%8B%D1%80%D0%B0._01.jpg/3840px-%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D1%8B%D0%B9_%D1%81%D1%8B%D1%87._%D0%A1%D0%BE%D0%B2%D0%B0_%D0%B2_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD%D0%B5_%D1%83%D1%80%D0%BE%D1%87%D0%B8%D1%89%D0%B0_%D0%91%D0%BE%D0%B7%D0%B6%D1%8B%D1%80%D0%B0._01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "image": "img/athene_noctua-91a7220e.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D1%8B%D0%B9_%D1%81%D1%8B%D1%87._%D0%A1%D0%BE%D0%B2%D0%B0_%D0%B2_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD%D0%B5_%D1%83%D1%80%D0%BE%D1%87%D0%B8%D1%89%D0%B0_%D0%91%D0%BE%D0%B7%D0%B6%D1%8B%D1%80%D0%B0._01.jpg",
             "license": null
@@ -1734,7 +1734,7 @@
     {
         "name": "White-spectacled Bulbul",
         "he_name": "\u05d1\u05d5\u05dc\u05d1\u05d5\u05dc \u05e6\u05d4\u05d5\u05d1-\u05e9\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/White-spectacled_bulbul.jpg/1280px-White-spectacled_bulbul.jpg",
+        "image": "img/pycnonotus_xanthopygos-cc17449e.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:White-spectacled_bulbul.jpg",
             "license": "CC BY-SA 3.0"
@@ -1771,7 +1771,7 @@
     {
         "name": "Eurasian Jackdaw",
         "he_name": "\u05e7\u05d0\u05e7",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Nordic_jackdaw_%2852563242448%29.jpg/1280px-Nordic_jackdaw_%2852563242448%29.jpg",
+        "image": "img/corvus_monedula-1229edf9.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Nordic_jackdaw_%2852563242448%29.jpg",
             "license": "CC BY-SA 2.0"
@@ -1811,7 +1811,7 @@
     {
         "name": "Eurasian Siskin",
         "he_name": "\u05d7\u05d5\u05e8\u05e4\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Eurasian_siskin_%28Spinus_spinus%29_male_Biebrzanski.jpg/1280px-Eurasian_siskin_%28Spinus_spinus%29_male_Biebrzanski.jpg",
+        "image": "img/spinus_spinus-9d83f3b9.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Eurasian_siskin_%28Spinus_spinus%29_male_Biebrzanski.jpg",
             "license": "CC BY-SA 4.0"
@@ -1853,7 +1853,7 @@
     {
         "name": "Eurasian Scops-Owl",
         "he_name": "\u05e9\u05e2\u05d9\u05e8 \u05de\u05e6\u05d5\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Scops_Owl_%28Otus_scops%29%2C_Kalloni%2C_Lesvos%2C_Greece%2C_19.04.2015_%2816773748434%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/otus_scops-204da00f.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Scops_Owl_%28Otus_scops%29%2C_Kalloni%2C_Lesvos%2C_Greece%2C_19.04.2015_%2816773748434%29.jpg",
             "license": null
@@ -1903,7 +1903,7 @@
     {
         "name": "Little Bittern",
         "he_name": "\u05d0\u05e0\u05e4\u05d9\u05ea \u05d2\u05de\u05d3\u05d9\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Zwergdommel.jpg/1280px-Zwergdommel.jpg",
+        "image": "img/ixobrychus_minutus-c168e247.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Zwergdommel.jpg",
             "license": "CC BY-SA 4.0"
@@ -1945,7 +1945,7 @@
     {
         "name": "European Goldfinch",
         "he_name": "\u05d7\u05d5\u05d7\u05d9\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/072_Wild_European_goldfinch_at_the_Parc_Jura_vaudois_Photo_by_Giles_Laurent.jpg/1280px-072_Wild_European_goldfinch_at_the_Parc_Jura_vaudois_Photo_by_Giles_Laurent.jpg",
+        "image": "img/carduelis_carduelis-8e4980de.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:072_Wild_European_goldfinch_at_the_Parc_Jura_vaudois_Photo_by_Giles_Laurent.jpg",
             "license": "CC BY-SA 4.0"
@@ -1985,7 +1985,7 @@
     {
         "name": "Tawny Pipit",
         "he_name": "\u05e4\u05e4\u05d9\u05d5\u05df \u05e6\u05d4\u05d5\u05d1",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Tawny_pipit_47.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/anthus_campestris-a4634303.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Tawny_pipit_47.jpg",
             "license": null
@@ -2027,7 +2027,7 @@
     {
         "name": "Savi's Warbler",
         "he_name": "\u05d7\u05e8\u05d2\u05d5\u05dc\u05df \u05d6\u05de\u05d9\u05e8\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Locustellaluscinioides.jpg",
+        "image": "img/locustella_luscinioides-27b1ecc5.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Locustellaluscinioides.jpg",
             "license": "CC BY 2.0"
@@ -2058,7 +2058,7 @@
     {
         "name": "Red-vented Bulbul",
         "he_name": "\u05d1\u05d5\u05dc\u05d1\u05d5\u05dc \u05d0\u05d3\u05d5\u05dd-\u05e9\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Red-vented_bulbul_-_Jamnagar_2023-11-13.jpg/1280px-Red-vented_bulbul_-_Jamnagar_2023-11-13.jpg",
+        "image": "img/pycnonotus_cafer-2336d88f.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Red-vented_bulbul_-_Jamnagar_2023-11-13.jpg",
             "license": "CC BY 4.0"
@@ -2095,7 +2095,7 @@
     {
         "name": "Common Bulbul",
         "he_name": "\u05d1\u05d5\u05dc\u05d1\u05d5\u05dc \u05d0\u05e4\u05e8\u05d9\u05e7\u05d0\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Common_bulbul_%28Pycnonotus_barbatus_barbatus%29.jpg/3840px-Common_bulbul_%28Pycnonotus_barbatus_barbatus%29.jpg",
+        "image": "img/pycnonotus_barbatus-03d29a39.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Common_bulbul_%28Pycnonotus_barbatus_barbatus%29.jpg",
             "license": null
@@ -2132,7 +2132,7 @@
     {
         "name": "Common Sandpiper",
         "he_name": "\u05d1\u05d9\u05e6\u05e0\u05d9\u05ea \u05dc\u05d1\u05e0\u05ea-\u05d1\u05d8\u05df",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Actitis_hypoleucos_-_Laem_Pak_Bia.jpg/1280px-Actitis_hypoleucos_-_Laem_Pak_Bia.jpg",
+        "image": "img/actitis_hypoleucos-1b519c13.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Actitis_hypoleucos_-_Laem_Pak_Bia.jpg",
             "license": "CC BY 3.0"
@@ -2177,7 +2177,7 @@
     {
         "name": "Rosy Starling",
         "he_name": "\u05d6\u05e8\u05d6\u05d9\u05e8 \u05d0\u05e8\u05d1\u05d4",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Pastor_roseus_2023.jpg/1280px-Pastor_roseus_2023.jpg",
+        "image": "img/pastor_roseus-f4007e20.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Pastor_roseus_2023.jpg",
             "license": null
@@ -2224,7 +2224,7 @@
     {
         "name": "Greater White-fronted Goose",
         "he_name": "\u05d0\u05d5\u05d5\u05d6 \u05dc\u05d1\u05df-\u05de\u05e6\u05d7",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Greater_white-fronted_goose_in_flight-1045.jpg/1280px-Greater_white-fronted_goose_in_flight-1045.jpg",
+        "image": "img/anser_albifrons-3e634fc6.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Greater_white-fronted_goose_in_flight-1045.jpg",
             "license": "CC BY-SA 4.0"
@@ -2271,7 +2271,7 @@
     {
         "name": "Barn Swallow",
         "he_name": "\u05e1\u05e0\u05d5\u05e0\u05d9\u05ea \u05d4\u05e8\u05e4\u05ea\u05d5\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Rauchschwalbe_Hirundo_rustica.jpg/1280px-Rauchschwalbe_Hirundo_rustica.jpg",
+        "image": "img/hirundo_rustica-507d07ee.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Rauchschwalbe_Hirundo_rustica.jpg",
             "license": "CC BY-SA 2.5"
@@ -2311,7 +2311,7 @@
     {
         "name": "Common House-Martin",
         "he_name": "\u05d8\u05e1\u05d9\u05ea \u05d1\u05ea\u05d9\u05dd",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Mehlschwalbe_Delichon_urbicum.jpg/1280px-Mehlschwalbe_Delichon_urbicum.jpg",
+        "image": "img/delichon_urbicum-d297f2d2.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Mehlschwalbe_Delichon_urbicum.jpg",
             "license": "CC BY-SA 2.5"
@@ -2356,7 +2356,7 @@
     {
         "name": "Hooded Crow",
         "he_name": "\u05e2\u05d5\u05e8\u05d1 \u05d0\u05e4\u05d5\u05e8",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Hooded_Crow_%28Corvus_cornix%29_City_Park%2C_Skopje%2C_North_Macedonia.jpg/3840px-Hooded_Crow_%28Corvus_cornix%29_City_Park%2C_Skopje%2C_North_Macedonia.jpg",
+        "image": "img/corvus_cornix-85b3a3a0.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Hooded_Crow_%28Corvus_cornix%29_City_Park%2C_Skopje%2C_North_Macedonia.jpg",
             "license": null
@@ -2396,7 +2396,7 @@
     {
         "name": "Gray Heron",
         "he_name": "\u05d0\u05e0\u05e4\u05d4 \u05d0\u05e4\u05d5\u05e8\u05d4",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Grey_Heron_%2854990114762%29_%28cropped%29.jpg/1280px-Grey_Heron_%2854990114762%29_%28cropped%29.jpg",
+        "image": "img/ardea_cinerea-b6070dde.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Grey_Heron_%2854990114762%29_%28cropped%29.jpg",
             "license": "CC BY-SA 4.0"
@@ -2441,7 +2441,7 @@
     {
         "name": "Rock Pigeon",
         "he_name": "\u05d9\u05d5\u05e0\u05ea \u05d4\u05e1\u05dc\u05e2",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg/1280px-Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg",
+        "image": "img/columba_livia-7eaf7da2.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg",
             "license": "CC BY 4.0"
@@ -2481,7 +2481,7 @@
     {
         "name": "Graceful Prinia",
         "he_name": "\u05e4\u05e9\u05d5\u05e9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Graceful_prinia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/prinia_gracilis-cccf34b5.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Graceful_prinia.jpg",
             "license": null
@@ -2518,7 +2518,7 @@
     {
         "name": "Eurasian Collared-Dove",
         "he_name": "\u05ea\u05d5\u05e8 \u05e6\u05d5\u05d5\u05d0\u05e8\u05d5\u05df",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/2022-04-06_Streptopelia_decaocto%2C_Plovdiv%2C_Bulgaria_1.jpg/1280px-2022-04-06_Streptopelia_decaocto%2C_Plovdiv%2C_Bulgaria_1.jpg",
+        "image": "img/streptopelia_decaocto-8d84a9db.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:2022-04-06_Streptopelia_decaocto%2C_Plovdiv%2C_Bulgaria_1.jpg",
             "license": "CC BY 4.0"
@@ -2558,7 +2558,7 @@
     {
         "name": "Wood Lark",
         "he_name": "\u05d7\u05d5\u05d2\u05ea \u05e2\u05e6\u05d9\u05dd",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Lullula_arborea_%28J%C3%A1n_Svetl%C3%ADk%29.jpg/1280px-Lullula_arborea_%28J%C3%A1n_Svetl%C3%ADk%29.jpg",
+        "image": "img/lullula_arborea-fb787f12.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Lullula_arborea_%28J%C3%A1n_Svetl%C3%ADk%29.jpg",
             "license": "CC BY-SA 2.0"
@@ -2589,7 +2589,7 @@
     {
         "name": "Great Bittern",
         "he_name": "\u05d0\u05e0\u05e4\u05d4 \u05de\u05e1\u05d5\u05e8\u05d8\u05d8\u05ea \u05d2\u05d3\u05d5\u05dc\u05d4",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Eurasian_Bittern_-_Torrile_-_Italy_4528_%2815409347121%29.jpg",
+        "image": "img/botaurus_stellaris-b3112bb6.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Eurasian_Bittern_-_Torrile_-_Italy_4528_%2815409347121%29.jpg",
             "license": "CC BY-SA 2.0"
@@ -2636,7 +2636,7 @@
     {
         "name": "Bank Swallow",
         "he_name": "\u05db\u05d5\u05db\u05d9\u05ea \u05d2\u05d3\u05d5\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Sand_martin_%28Riparia_riparia%29%2C_Guidel-Plage%2C_Brittany%2C_France_%2819765483180%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/riparia_riparia-ed682a1c.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Sand_martin_%28Riparia_riparia%29%2C_Guidel-Plage%2C_Brittany%2C_France_%2819765483180%29.jpg",
             "license": null
@@ -2681,7 +2681,7 @@
     {
         "name": "Brambling",
         "he_name": "\u05e4\u05e8\u05d5\u05e9 \u05d4\u05e8\u05d9\u05dd",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Pinson_du_nord.jpg/1280px-Pinson_du_nord.jpg",
+        "image": "img/fringilla_montifringilla-8dc52238.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Pinson_du_nord.jpg",
             "license": "CC BY-SA 3.0"
@@ -2721,7 +2721,7 @@
     {
         "name": "River Warbler",
         "he_name": "\u05d7\u05e8\u05d2\u05d5\u05dc\u05df \u05e0\u05d7\u05dc\u05d9\u05dd",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Flodsangare.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/locustella_fluviatilis-011e68de.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Flodsangare.jpg",
             "license": null
@@ -2763,7 +2763,7 @@
     {
         "name": "Fieldfare",
         "he_name": "\u05e7\u05d9\u05db\u05dc\u05d9 \u05d0\u05e4\u05d5\u05e8",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Turdus_pilaris_EM1B9020_%2834450664312%29.jpg/1280px-Turdus_pilaris_EM1B9020_%2834450664312%29.jpg",
+        "image": "img/turdus_pilaris-bb806fb5.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Turdus_pilaris_EM1B9020_%2834450664312%29.jpg",
             "license": null
@@ -2800,7 +2800,7 @@
     {
         "name": "Spotted Redshank",
         "he_name": "\u05d1\u05d9\u05e6\u05e0\u05d9\u05ea \u05d0\u05d3\u05d5\u05de\u05ea \u05e8\u05d2\u05dc",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Spottedredshankbreedingplumage2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/tringa_erythropus-8936a610.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Spottedredshankbreedingplumage2.jpg",
             "license": null
@@ -2837,7 +2837,7 @@
     {
         "name": "Common Crane",
         "he_name": "\u05e2\u05d2\u05d5\u05e8 \u05d0\u05e4\u05d5\u05e8",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Common_crane_grus_grus.jpg/1280px-Common_crane_grus_grus.jpg",
+        "image": "img/grus_grus-27e792e1.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Common_crane_grus_grus.jpg",
             "license": "CC BY-SA 2.5"
@@ -2879,7 +2879,7 @@
     {
         "name": "Dunnock",
         "he_name": "\u05e1\u05ea\u05e8\u05d9 \u05de\u05e6\u05d5\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Dunnock_%28Prunella_modularis%29_3.jpg/3840px-Dunnock_%28Prunella_modularis%29_3.jpg",
+        "image": "img/prunella_modularis-cd8e4976.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Dunnock_%28Prunella_modularis%29_3.jpg",
             "license": null
@@ -2916,7 +2916,7 @@
     {
         "name": "Eurasian Nuthatch",
         "he_name": "\u05e1\u05d9\u05d8\u05d4 \u05d0\u05d9\u05e8\u05d5\u05e4\u05d9\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Kleiber_Sitta_europaea-0447.jpg/1920px-Kleiber_Sitta_europaea-0447.jpg",
+        "image": "img/sitta_europaea-c70a6494.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Kleiber_Sitta_europaea-0447.jpg",
             "license": null
@@ -2956,7 +2956,7 @@
     {
         "name": "Dunlin",
         "he_name": "\u05d7\u05d5\u05e4\u05d9\u05ea \u05d0\u05dc\u05e4\u05d9\u05e0\u05d9\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Dunlin_%28Calidris_alpina%29_in_the_Delaware_Bay_at_Heislerville_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png/1280px-Dunlin_%28Calidris_alpina%29_in_the_Delaware_Bay_at_Heislerville_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png",
+        "image": "img/calidris_alpina-e11398a6.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Dunlin_%28Calidris_alpina%29_in_the_Delaware_Bay_at_Heislerville_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png",
             "license": "CC BY-SA 4.0"
@@ -2998,7 +2998,7 @@
     {
         "name": "Eurasian Nightjar",
         "he_name": "\u05ea\u05d7\u05de\u05e1 \u05d0\u05d9\u05e8\u05d5\u05e4\u05d9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/%C5%9Eivanxap%C3%AEnok.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/caprimulgus_europaeus-74aa8a92.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:%C5%9Eivanxap%C3%AEnok.jpg",
             "license": null
@@ -3035,7 +3035,7 @@
     {
         "name": "Yellow-billed Chough",
         "he_name": "\u05d6\u05d2 \u05e6\u05d4\u05d5\u05d1-\u05de\u05e7\u05d5\u05e8",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Alpine_Chough_by_Jim_Higham.jpg/1280px-Alpine_Chough_by_Jim_Higham.jpg",
+        "image": "img/pyrrhocorax_graculus-8ad2af59.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Alpine_Chough_by_Jim_Higham.jpg",
             "license": "CC BY 2.0"
@@ -3077,7 +3077,7 @@
     {
         "name": "Black-crowned Night-Heron",
         "he_name": "\u05d0\u05e0\u05e4\u05ea \u05dc\u05d9\u05dc\u05d4 \u05de\u05e6\u05d5\u05d9\u05d4",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Nycticorax_nycticorax_457953189.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/nycticorax_nycticorax-6c70a867.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Nycticorax_nycticorax_457953189.jpg",
             "license": null
@@ -3122,7 +3122,7 @@
     {
         "name": "Lesser Kestrel",
         "he_name": "\u05d1\u05d6 \u05d0\u05d3\u05d5\u05dd",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Lesser_Kestrel_%28Male%29.jpg/3840px-Lesser_Kestrel_%28Male%29.jpg",
+        "image": "img/falco_naumanni-c402cd3d.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Lesser_Kestrel_%28Male%29.jpg",
             "license": null
@@ -3169,7 +3169,7 @@
     {
         "name": "Common Goldeneye",
         "he_name": "\u05e2\u05d1\u05e8\u05d0\u05e9 \u05d9\u05e8\u05d5\u05e7",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Common_Goldeneye_%28Bucephala_clangula%29.jpg",
+        "image": "img/bucephala_clangula-d0ecb952.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Common_Goldeneye_%28Bucephala_clangula%29.jpg",
             "license": "CC BY 2.0"
@@ -3221,7 +3221,7 @@
     {
         "name": "Redwing",
         "he_name": "\u05e7\u05d9\u05db\u05dc\u05d9 \u05dc\u05d1\u05df-\u05d2\u05d1\u05d4",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Redwing_Turdus_iliacus.jpg/3840px-Redwing_Turdus_iliacus.jpg",
+        "image": "img/turdus_iliacus-75536ead.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Redwing_Turdus_iliacus.jpg",
             "license": null
@@ -3268,7 +3268,7 @@
     {
         "name": "Rufous-tailed Scrub-Robin",
         "he_name": "\u05d7\u05de\u05e8\u05d9\u05d9\u05d4 \u05d7\u05dc\u05d5\u05d3\u05ea-\u05d6\u05e0\u05d1",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Agrobate_roux_au_Parc_National_de_l%27Ichkeul_%28Tunisia%29%2C_crop.jpg/1920px-Agrobate_roux_au_Parc_National_de_l%27Ichkeul_%28Tunisia%29%2C_crop.jpg",
+        "image": "img/cercotrichas_galactotes-80abe0fb.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Agrobate_roux_au_Parc_National_de_l%27Ichkeul_%28Tunisia%29%2C_crop.jpg",
             "license": null
@@ -3310,7 +3310,7 @@
     {
         "name": "Great Spotted Cuckoo",
         "he_name": "\u05e7\u05d5\u05e7\u05d9\u05d9\u05d4 \u05de\u05e6\u05d5\u05d9\u05e6\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Clamator_glandarius_%28cropped_2%29.jpg",
+        "image": "img/clamator_glandarius-e8140bc9.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Clamator_glandarius_%28cropped_2%29.jpg",
             "license": "CC BY-SA 4.0"
@@ -3350,7 +3350,7 @@
     {
         "name": "House Sparrow",
         "he_name": "\u05d3\u05e8\u05d5\u05e8 \u05d4\u05d1\u05d9\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/House_sparrow_male_in_Prospect_Park_%2853532%29.jpg/1280px-House_sparrow_male_in_Prospect_Park_%2853532%29.jpg",
+        "image": "img/passer_domesticus-0c89dbc6.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_%2853532%29.jpg",
             "license": "CC BY-SA 4.0"
@@ -3395,7 +3395,7 @@
     {
         "name": "Great Gray Shrike",
         "he_name": "\u05d7\u05e0\u05e7\u05df \u05d2\u05d3\u05d5\u05dc",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Great_Grey_Shrike_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg/3840px-Great_Grey_Shrike_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "image": "img/lanius_excubitor-9bd830d1.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Great_Grey_Shrike_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg",
             "license": null
@@ -3432,7 +3432,7 @@
     {
         "name": "Common Raven",
         "he_name": "\u05e2\u05d5\u05e8\u05d1 \u05e9\u05d7\u05d5\u05e8",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Corvus_corax_ad_berlin_090516.jpg/1280px-Corvus_corax_ad_berlin_090516.jpg",
+        "image": "img/corvus_corax-ca4ed274.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Corvus_corax_ad_berlin_090516.jpg",
             "license": "CC BY-SA 3.0"
@@ -3466,7 +3466,7 @@
     {
         "name": "Laughing Dove",
         "he_name": "\u05e6\u05d5\u05e6\u05dc\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/140_Laughing_dove_in_Twyfelfontein_Photo_by_Giles_Laurent.jpg/3840px-140_Laughing_dove_in_Twyfelfontein_Photo_by_Giles_Laurent.jpg",
+        "image": "img/streptopelia_senegalensis-067aab3b.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:140_Laughing_dove_in_Twyfelfontein_Photo_by_Giles_Laurent.jpg",
             "license": null
@@ -3506,7 +3506,7 @@
     {
         "name": "Meadow Pipit",
         "he_name": "\u05e4\u05e4\u05d9\u05d5\u05df \u05e9\u05d3\u05d5\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Wiesenpieper_Meadow_pipit.jpg/3840px-Wiesenpieper_Meadow_pipit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "image": "img/anthus_pratensis-c487674d.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Wiesenpieper_Meadow_pipit.jpg",
             "license": null
@@ -3537,7 +3537,7 @@
     {
         "name": "Cattle Egret",
         "he_name": "\u05d0\u05e0\u05e4\u05d9\u05ea \u05d1\u05e7\u05e8 \u05de\u05e2\u05e8\u05d1\u05d9\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Kuhreiher_am_Strand_in_%C3%84gypten_9528BE.jpg/1280px-Kuhreiher_am_Strand_in_%C3%84gypten_9528BE.jpg",
+        "image": "img/bubulcus_ibis-b86c4557.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Kuhreiher_am_Strand_in_%C3%84gypten_9528BE.jpg",
             "license": "CC BY-SA 4.0"
@@ -3587,7 +3587,7 @@
     {
         "name": "Long-eared Owl",
         "he_name": "\u05d9\u05e0\u05e9\u05d5\u05e3 \u05e2\u05e6\u05d9\u05dd",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Long-eared_Owl_-_Kisjuszallas_-_Hungary_S4E0920_%2815671750198%29.jpg",
+        "image": "img/asio_otus-7219b388.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Long-eared_Owl_-_Kisjuszallas_-_Hungary_S4E0920_%2815671750198%29.jpg",
             "license": "CC BY-SA 2.0"
@@ -3632,7 +3632,7 @@
     {
         "name": "Blue Rock-Thrush",
         "he_name": "\u05e6\u05d5\u05e7\u05d9\u05ea \u05d1\u05d5\u05d3\u05d3\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Monticola_solitarius%2C_Spain_1.jpg",
+        "image": "img/monticola_solitarius-7729336f.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Monticola_solitarius%2C_Spain_1.jpg",
             "license": "CC BY 2.0"
@@ -3663,7 +3663,7 @@
     {
         "name": "Common Redshank",
         "he_name": "\u05d1\u05d9\u05e6\u05e0\u05d9\u05ea \u05dc\u05d1\u05e0\u05ea-\u05db\u05e0\u05e3",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Common_redshank_%28Tringa_totanus%29_breeding_Marken.jpg/3840px-Common_redshank_%28Tringa_totanus%29_breeding_Marken.jpg",
+        "image": "img/tringa_totanus-5c2e00fc.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Common_redshank_%28Tringa_totanus%29_breeding_Marken.jpg",
             "license": null
@@ -3708,7 +3708,7 @@
     {
         "name": "White-throated Dipper",
         "he_name": null,
-        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Cinclus_cinclus_-Kirkcudbright%2C_Scotland-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/cinclus_cinclus-5fd3f52f.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Cinclus_cinclus_-Kirkcudbright%2C_Scotland-8.jpg",
             "license": null
@@ -3745,7 +3745,7 @@
     {
         "name": "Whimbrel",
         "he_name": "\u05d7\u05e8\u05de\u05e9\u05d5\u05df \u05e7\u05d8\u05df",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Whimbrel_%28Numenius_phaeopus%29_Dalvikurbyggd.jpg/1280px-Whimbrel_%28Numenius_phaeopus%29_Dalvikurbyggd.jpg",
+        "image": "img/numenius_phaeopus-f6a1b6d8.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Whimbrel_%28Numenius_phaeopus%29_Dalvikurbyggd.jpg",
             "license": "CC BY-SA 4.0"
@@ -3792,7 +3792,7 @@
     {
         "name": "Eurasian Penduline-Tit",
         "he_name": "\u05e8\u05de\u05d9\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Remiz_pendulinus_3_%28Martin_Mecnarowski%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/remiz_pendulinus-c3b03184.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Remiz_pendulinus_3_%28Martin_Mecnarowski%29.jpg",
             "license": null
@@ -3823,7 +3823,7 @@
     {
         "name": "Alexandrine Parakeet",
         "he_name": "\u05d3\u05e8\u05e8\u05d4 \u05d0\u05dc\u05db\u05e1\u05e0\u05d3\u05e8\u05d5\u05e0\u05d9\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Alexandrine_parakeet_%28Psittacula_eupatria_eupatria%29_male.jpg/1280px-Alexandrine_parakeet_%28Psittacula_eupatria_eupatria%29_male.jpg",
+        "image": "img/psittacula_eupatria-e0276748.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Alexandrine_parakeet_%28Psittacula_eupatria_eupatria%29_male.jpg",
             "license": "CC BY-SA 4.0"
@@ -3868,7 +3868,7 @@
     {
         "name": "Clamorous Reed Warbler",
         "he_name": "\u05e7\u05e0\u05d9\u05ea \u05d0\u05e4\u05e8\u05d9\u05e7\u05e0\u05d9\u05ea",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Clamorous_reed_warbler.jpg/1280px-Clamorous_reed_warbler.jpg",
+        "image": "img/acrocephalus_stentoreus-f9b49665.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Clamorous_reed_warbler.jpg",
             "license": "CC BY 2.5"
@@ -3910,7 +3910,7 @@
     {
         "name": "Sardinian Warbler",
         "he_name": "\u05e1\u05d1\u05db\u05d9 \u05e9\u05d7\u05d5\u05e8-\u05e8\u05d0\u05e9",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Sardinian_Warbler.jpg/1280px-Sardinian_Warbler.jpg",
+        "image": "img/curruca_melanocephala-c1a5a28e.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Sardinian_Warbler.jpg",
             "license": "CC BY-SA 2.5"
@@ -3947,7 +3947,7 @@
     {
         "name": "Horned Lark",
         "he_name": "\u05e6\u05d7\u05d9\u05d7\u05e0\u05d9\u05ea \u05d4\u05d7\u05e8\u05de\u05d5\u05df",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Horned_lark_%28eremophila_alpestris%29_01.jpg/1280px-Horned_lark_%28eremophila_alpestris%29_01.jpg",
+        "image": "img/eremophila_alpestris-1cff6a73.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Horned_lark_%28eremophila_alpestris%29_01.jpg",
             "license": "CC BY 4.0"
@@ -3992,7 +3992,7 @@
     {
         "name": "Yellowhammer",
         "he_name": "\u05d2\u05d9\u05d1\u05ea\u05d5\u05df \u05e6\u05d4\u05d5\u05d1",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Goldammer_Emberiza_citrinella.jpg/1280px-Goldammer_Emberiza_citrinella.jpg",
+        "image": "img/emberiza_citrinella-a329d010.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Goldammer_Emberiza_citrinella.jpg",
             "license": "CC BY-SA 2.5"
@@ -4029,7 +4029,7 @@
     {
         "name": "Eastern Olivaceous Warbler",
         "he_name": null,
-        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Eastern_olivaceous_warbler_%28Iduna_pallida%29_by_Lior_Kislev.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "image": "img/iduna_pallida-3f415d70.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Eastern_olivaceous_warbler_%28Iduna_pallida%29_by_Lior_Kislev.jpg",
             "license": null
