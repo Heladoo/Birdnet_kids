@@ -1,5 +1,45 @@
 [
     {
+        "name": "Bearded Reedling",
+        "he_name": "\u05e9\u05e4\u05de\u05ea\u05df",
+        "image": "img/panurus_biarmicus-f1f75fe0.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%83%D1%81%D0%B0%D1%87_8066.jpg",
+            "license": null
+        },
+        "audio": "audio/panurus_biarmicus.mp3",
+        "last_seen": "2026-12-06T22:15:15",
+        "week_count": 10,
+        "v2_confidence": 0.9665,
+        "badges": [
+            {
+                "i": "\ud83d\udc8e",
+                "en": "Rare",
+                "he": "\u05e0\u05d3\u05d9\u05e8\u05d4"
+            }
+        ],
+        "v3_confidence": 0.8256,
+        "perch_confidence": 0.2002,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "Bearded Reedling",
+            "agrees": true
+        },
+        "sci": "Panurus biarmicus",
+        "order": "Passeriformes",
+        "family": "Panuridae",
+        "local": 0,
+        "residency": "",
+        "dawn_frac": 0.0328,
+        "dawn_total": 61,
+        "v3_top_label": "Panurus biarmicus_Bearded Reedling",
+        "v3_top_confidence": 0.8256,
+        "perch_top_label": "Panurus biarmicus_Bearded Reedling",
+        "perch_top_confidence": 0.2002,
+        "photo": true
+    },
+    {
         "name": "Spur-winged Lapwing",
         "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
         "image": "img/vanellus_spinosus-549a8d95.webp",
@@ -8,8 +48,8 @@
             "license": null
         },
         "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-06T20:36:06",
-        "week_count": 597,
+        "last_seen": "2026-12-06T22:13:36",
+        "week_count": 600,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -37,7 +77,7 @@
         "local": 7624,
         "residency": "resident",
         "dawn_frac": 0.0929,
-        "dawn_total": 17451,
+        "dawn_total": 17454,
         "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "v3_top_confidence": 0.9488,
         "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
@@ -1121,46 +1161,6 @@
         "v3_top_confidence": 0.1683,
         "perch_top_label": "Hirundo rustica_Barn Swallow",
         "perch_top_confidence": 0.0592,
-        "photo": true
-    },
-    {
-        "name": "Bearded Reedling",
-        "he_name": "\u05e9\u05e4\u05de\u05ea\u05df",
-        "image": "img/panurus_biarmicus-f1f75fe0.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%83%D1%81%D0%B0%D1%87_8066.jpg",
-            "license": null
-        },
-        "audio": "audio/panurus_biarmicus.mp3",
-        "last_seen": "2026-12-04T21:46:41",
-        "week_count": 9,
-        "v2_confidence": 0.9665,
-        "badges": [
-            {
-                "i": "\ud83d\udc8e",
-                "en": "Rare",
-                "he": "\u05e0\u05d3\u05d9\u05e8\u05d4"
-            }
-        ],
-        "v3_confidence": 0.8256,
-        "perch_confidence": 0.2002,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Bearded Reedling",
-            "agrees": true
-        },
-        "sci": "Panurus biarmicus",
-        "order": "Passeriformes",
-        "family": "Panuridae",
-        "local": 0,
-        "residency": "",
-        "dawn_frac": 0.0333,
-        "dawn_total": 60,
-        "v3_top_label": "Panurus biarmicus_Bearded Reedling",
-        "v3_top_confidence": 0.8256,
-        "perch_top_label": "Panurus biarmicus_Bearded Reedling",
-        "perch_top_confidence": 0.2002,
         "photo": true
     },
     {
