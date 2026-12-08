@@ -8,8 +8,8 @@
             "license": null
         },
         "audio": "audio/psittacula_krameri.mp3",
-        "last_seen": "2026-12-08T14:59:17",
-        "week_count": 185,
+        "last_seen": "2026-12-08T15:59:09",
+        "week_count": 195,
         "v2_confidence": 0.9908,
         "badges": [
             {
@@ -32,11 +32,98 @@
         "local": 5606,
         "residency": "resident",
         "dawn_frac": 0.0209,
-        "dawn_total": 8645,
+        "dawn_total": 8655,
         "v3_top_label": "Psittacula krameri_Rose-ringed Parakeet",
         "v3_top_confidence": 0.9194,
         "perch_top_label": "Psittacula krameri_Rose-ringed Parakeet",
         "perch_top_confidence": 0.5288,
+        "photo": true
+    },
+    {
+        "name": "White Wagtail",
+        "he_name": "\u05e0\u05d7\u05dc\u05d9\u05d0\u05dc\u05d9 \u05dc\u05d1\u05df",
+        "image": "img/motacilla_alba-48fa0224.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:20180415_015_Winterswijk_Witte_kwikstaart_%2840785272624%29.jpg",
+            "license": null
+        },
+        "audio": "audio/motacilla_alba.mp3",
+        "last_seen": "2026-12-08T15:34:17",
+        "week_count": 120,
+        "v2_confidence": 0.9981,
+        "badges": [
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            }
+        ],
+        "v3_confidence": 0.9372,
+        "perch_confidence": 0.4765,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "White Wagtail",
+            "agrees": true
+        },
+        "sci": "Motacilla alba",
+        "order": "Passeriformes",
+        "family": "Motacillidae",
+        "local": 6392,
+        "residency": "migrant",
+        "dawn_frac": 0.069,
+        "dawn_total": 3607,
+        "v3_top_label": "Motacilla alba_White Wagtail",
+        "v3_top_confidence": 0.9372,
+        "perch_top_label": "Motacilla alba_White Wagtail",
+        "perch_top_confidence": 0.4765,
+        "photo": true
+    },
+    {
+        "name": "Caspian Tern",
+        "he_name": "\u05e9\u05d7\u05e4\u05d9\u05ea \u05db\u05e1\u05e4\u05d9\u05ea",
+        "image": "img/hydroprogne_caspia-c9be39bb.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Sterna-caspia-010.jpg",
+            "license": "CC BY-SA 3.0"
+        },
+        "audio": "audio/hydroprogne_caspia.mp3",
+        "last_seen": "2026-12-08T15:08:13",
+        "week_count": 2,
+        "v2_confidence": 0.9281,
+        "badges": [
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            },
+            {
+                "i": "\ud83d\udc8e",
+                "en": "Rare",
+                "he": "\u05e0\u05d3\u05d9\u05e8\u05d4"
+            },
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
+        "v3_confidence": 0.4581,
+        "perch_confidence": 0,
+        "v3_agrees": true,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Hydroprogne caspia",
+        "order": "Charadriiformes",
+        "family": "Laridae",
+        "local": 5,
+        "residency": "migrant",
+        "dawn_frac": 0,
+        "dawn_total": 11,
+        "v3_top_label": "Hydroprogne caspia_Caspian Tern",
+        "v3_top_confidence": 0.4581,
+        "perch_top_label": "Chroicocephalus ridibundus_Black-headed Gull",
+        "perch_top_confidence": 0.0529,
         "photo": true
     },
     {
@@ -48,8 +135,8 @@
             "license": null
         },
         "audio": "audio/phylloscopus_collybita.mp3",
-        "last_seen": "2026-12-08T14:57:47",
-        "week_count": 305,
+        "last_seen": "2026-12-08T15:00:45",
+        "week_count": 306,
         "v2_confidence": 0.9969,
         "badges": [
             {
@@ -72,7 +159,7 @@
         "local": 4039,
         "residency": "migrant",
         "dawn_frac": 0.0703,
-        "dawn_total": 1280,
+        "dawn_total": 1281,
         "v3_top_label": "Phylloscopus collybita_Common Chiffchaff",
         "v3_top_confidence": 0.886,
         "perch_top_label": "Phylloscopus collybita_Common Chiffchaff",
@@ -117,46 +204,6 @@
         "v3_top_confidence": 0.9523,
         "perch_top_label": "Acridotheres tristis_Common Myna",
         "perch_top_confidence": 0.4667,
-        "photo": true
-    },
-    {
-        "name": "White Wagtail",
-        "he_name": "\u05e0\u05d7\u05dc\u05d9\u05d0\u05dc\u05d9 \u05dc\u05d1\u05df",
-        "image": "img/motacilla_alba-48fa0224.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:20180415_015_Winterswijk_Witte_kwikstaart_%2840785272624%29.jpg",
-            "license": null
-        },
-        "audio": "audio/motacilla_alba.mp3",
-        "last_seen": "2026-12-08T14:27:37",
-        "week_count": 119,
-        "v2_confidence": 0.9981,
-        "badges": [
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            }
-        ],
-        "v3_confidence": 0.9372,
-        "perch_confidence": 0.4765,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "White Wagtail",
-            "agrees": true
-        },
-        "sci": "Motacilla alba",
-        "order": "Passeriformes",
-        "family": "Motacillidae",
-        "local": 6392,
-        "residency": "migrant",
-        "dawn_frac": 0.0691,
-        "dawn_total": 3606,
-        "v3_top_label": "Motacilla alba_White Wagtail",
-        "v3_top_confidence": 0.9372,
-        "perch_top_label": "Motacilla alba_White Wagtail",
-        "perch_top_confidence": 0.4765,
         "photo": true
     },
     {
@@ -752,53 +799,6 @@
         "v3_top_confidence": 0.2696,
         "perch_top_label": "Agelaius phoeniceus_Red-winged Blackbird",
         "perch_top_confidence": 0.1165,
-        "photo": true
-    },
-    {
-        "name": "Caspian Tern",
-        "he_name": "\u05e9\u05d7\u05e4\u05d9\u05ea \u05db\u05e1\u05e4\u05d9\u05ea",
-        "image": "img/hydroprogne_caspia-c9be39bb.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Sterna-caspia-010.jpg",
-            "license": "CC BY-SA 3.0"
-        },
-        "audio": "audio/hydroprogne_caspia.mp3",
-        "last_seen": "2026-12-07T15:52:47",
-        "week_count": 1,
-        "v2_confidence": 0.9281,
-        "badges": [
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            },
-            {
-                "i": "\ud83d\udc8e",
-                "en": "Rare",
-                "he": "\u05e0\u05d3\u05d9\u05e8\u05d4"
-            },
-            {
-                "i": "\ud83c\udf0a",
-                "en": "Waterbird",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
-            }
-        ],
-        "v3_confidence": 0.4581,
-        "perch_confidence": 0,
-        "v3_agrees": true,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Hydroprogne caspia",
-        "order": "Charadriiformes",
-        "family": "Laridae",
-        "local": 5,
-        "residency": "migrant",
-        "dawn_frac": 0,
-        "dawn_total": 10,
-        "v3_top_label": "Hydroprogne caspia_Caspian Tern",
-        "v3_top_confidence": 0.4581,
-        "perch_top_label": "Chroicocephalus ridibundus_Black-headed Gull",
-        "perch_top_confidence": 0.0529,
         "photo": true
     },
     {
