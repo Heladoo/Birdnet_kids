@@ -8,8 +8,8 @@
             "license": null
         },
         "audio": "audio/motacilla_alba.mp3",
-        "last_seen": "2026-12-09T08:57:33",
-        "week_count": 104,
+        "last_seen": "2026-12-09T09:28:53",
+        "week_count": 108,
         "v2_confidence": 0.9981,
         "badges": [
             {
@@ -31,8 +31,8 @@
         "family": "Motacillidae",
         "local": 6392,
         "residency": "migrant",
-        "dawn_frac": 0.0691,
-        "dawn_total": 3620,
+        "dawn_frac": 0.069,
+        "dawn_total": 3624,
         "v3_top_label": "Motacilla alba_White Wagtail",
         "v3_top_confidence": 0.9372,
         "perch_top_label": "Motacilla alba_White Wagtail",
@@ -48,8 +48,8 @@
             "license": null
         },
         "audio": "audio/phylloscopus_collybita.mp3",
-        "last_seen": "2026-12-09T08:53:08",
-        "week_count": 227,
+        "last_seen": "2026-12-09T09:27:08",
+        "week_count": 234,
         "v2_confidence": 0.9969,
         "badges": [
             {
@@ -71,8 +71,8 @@
         "family": "Phylloscopidae",
         "local": 4039,
         "residency": "migrant",
-        "dawn_frac": 0.0693,
-        "dawn_total": 1298,
+        "dawn_frac": 0.069,
+        "dawn_total": 1305,
         "v3_top_label": "Phylloscopus collybita_Common Chiffchaff",
         "v3_top_confidence": 0.886,
         "perch_top_label": "Phylloscopus collybita_Common Chiffchaff",
@@ -88,8 +88,8 @@
             "license": null
         },
         "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-09T08:44:01",
-        "week_count": 616,
+        "last_seen": "2026-12-09T09:23:42",
+        "week_count": 618,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -116,12 +116,92 @@
         "family": "Charadriidae",
         "local": 7624,
         "residency": "resident",
-        "dawn_frac": 0.0928,
-        "dawn_total": 17616,
+        "dawn_frac": 0.0927,
+        "dawn_total": 17618,
         "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "v3_top_confidence": 0.9488,
         "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "perch_top_confidence": 0.3531,
+        "photo": true
+    },
+    {
+        "name": "Red-billed Chough",
+        "he_name": "\u05d6\u05d2 \u05d0\u05d3\u05d5\u05dd-\u05de\u05e7\u05d5\u05e8",
+        "image": "img/pyrrhocorax_pyrrhocorax-d50f5ea5.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Bran_goesgoch_Pyrrhocorax_pyrrhocorax.jpg",
+            "license": "CC BY-SA 4.0"
+        },
+        "audio": "audio/pyrrhocorax_pyrrhocorax.mp3",
+        "last_seen": "2026-12-09T09:19:29",
+        "week_count": 1,
+        "v2_confidence": 0.9573,
+        "badges": [
+            {
+                "i": "\ud83d\udc8e",
+                "en": "Rare",
+                "he": "\u05e0\u05d3\u05d9\u05e8\u05d4"
+            }
+        ],
+        "v3_confidence": 0.3511,
+        "perch_confidence": 0.1419,
+        "v3_agrees": false,
+        "perch_agrees": false,
+        "second_opinion": {
+            "com": "Western Jackdaw",
+            "agrees": false
+        },
+        "sci": "Pyrrhocorax pyrrhocorax",
+        "order": "Passeriformes",
+        "family": "Corvidae",
+        "local": 0,
+        "residency": "",
+        "dawn_frac": 0,
+        "dawn_total": 5,
+        "v3_top_label": "Coloeus monedula_Western Jackdaw",
+        "v3_top_confidence": 0.6096,
+        "perch_top_label": "Coloeus monedula_Western Jackdaw",
+        "perch_top_confidence": 0.163,
+        "photo": true
+    },
+    {
+        "name": "Eurasian Jay",
+        "he_name": "\u05e2\u05d5\u05e8\u05d1\u05e0\u05d9 \u05e9\u05d7\u05d5\u05e8-\u05db\u05d9\u05e4\u05d4",
+        "image": "img/garrulus_glandarius-c2bab21b.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg",
+            "license": "CC BY-SA 3.0"
+        },
+        "audio": "audio/garrulus_glandarius.mp3",
+        "last_seen": "2026-12-09T09:16:50",
+        "week_count": 4,
+        "v2_confidence": 0.9826,
+        "badges": [
+            {
+                "i": "\ud83c\udfe0",
+                "en": "Resident",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
+            }
+        ],
+        "v3_confidence": 0.9605,
+        "perch_confidence": 0.943,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "Eurasian Jay",
+            "agrees": true
+        },
+        "sci": "Garrulus glandarius",
+        "order": "Passeriformes",
+        "family": "Corvidae",
+        "local": 4596,
+        "residency": "resident",
+        "dawn_frac": 0.17,
+        "dawn_total": 100,
+        "v3_top_label": "Garrulus glandarius_Eurasian Jay",
+        "v3_top_confidence": 0.9605,
+        "perch_top_label": "Garrulus glandarius_Eurasian Jay",
+        "perch_top_confidence": 0.943,
         "photo": true
     },
     {
@@ -133,8 +213,8 @@
             "license": null
         },
         "audio": "audio/psittacula_krameri.mp3",
-        "last_seen": "2026-12-09T08:39:44",
-        "week_count": 204,
+        "last_seen": "2026-12-09T09:09:46",
+        "week_count": 208,
         "v2_confidence": 0.9908,
         "badges": [
             {
@@ -156,8 +236,8 @@
         "family": "Psittacidae",
         "local": 5606,
         "residency": "resident",
-        "dawn_frac": 0.0209,
-        "dawn_total": 8680,
+        "dawn_frac": 0.0208,
+        "dawn_total": 8684,
         "v3_top_label": "Psittacula krameri_Rose-ringed Parakeet",
         "v3_top_confidence": 0.9194,
         "perch_top_label": "Psittacula krameri_Rose-ringed Parakeet",
@@ -1926,46 +2006,6 @@
         "v3_top_confidence": 0.4616,
         "perch_top_label": "Anas crecca_Eurasian Teal",
         "perch_top_confidence": 0.709,
-        "photo": true
-    },
-    {
-        "name": "Eurasian Jay",
-        "he_name": "\u05e2\u05d5\u05e8\u05d1\u05e0\u05d9 \u05e9\u05d7\u05d5\u05e8-\u05db\u05d9\u05e4\u05d4",
-        "image": "img/garrulus_glandarius-c2bab21b.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg",
-            "license": "CC BY-SA 3.0"
-        },
-        "audio": "audio/garrulus_glandarius.mp3",
-        "last_seen": "2026-12-03T16:36:31",
-        "week_count": 1,
-        "v2_confidence": 0.9826,
-        "badges": [
-            {
-                "i": "\ud83c\udfe0",
-                "en": "Resident",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
-            }
-        ],
-        "v3_confidence": 0.9605,
-        "perch_confidence": 0.943,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Eurasian Jay",
-            "agrees": true
-        },
-        "sci": "Garrulus glandarius",
-        "order": "Passeriformes",
-        "family": "Corvidae",
-        "local": 4596,
-        "residency": "resident",
-        "dawn_frac": 0.1753,
-        "dawn_total": 97,
-        "v3_top_label": "Garrulus glandarius_Eurasian Jay",
-        "v3_top_confidence": 0.9605,
-        "perch_top_label": "Garrulus glandarius_Eurasian Jay",
-        "perch_top_confidence": 0.943,
         "photo": true
     },
     {
@@ -5971,46 +6011,6 @@
         "v3_top_confidence": 0.3812,
         "perch_top_label": "Ficedula albicollis_Collared Flycatcher",
         "perch_top_confidence": 0.2257,
-        "photo": true
-    },
-    {
-        "name": "Red-billed Chough",
-        "he_name": "\u05d6\u05d2 \u05d0\u05d3\u05d5\u05dd-\u05de\u05e7\u05d5\u05e8",
-        "image": "img/pyrrhocorax_pyrrhocorax-d50f5ea5.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Bran_goesgoch_Pyrrhocorax_pyrrhocorax.jpg",
-            "license": "CC BY-SA 4.0"
-        },
-        "audio": "audio/pyrrhocorax_pyrrhocorax.mp3",
-        "last_seen": "2026-09-23T14:08:21",
-        "week_count": 0,
-        "v2_confidence": 0.9573,
-        "badges": [
-            {
-                "i": "\ud83d\udc8e",
-                "en": "Rare",
-                "he": "\u05e0\u05d3\u05d9\u05e8\u05d4"
-            }
-        ],
-        "v3_confidence": 0.3511,
-        "perch_confidence": 0.1419,
-        "v3_agrees": false,
-        "perch_agrees": false,
-        "second_opinion": {
-            "com": "Western Jackdaw",
-            "agrees": false
-        },
-        "sci": "Pyrrhocorax pyrrhocorax",
-        "order": "Passeriformes",
-        "family": "Corvidae",
-        "local": 0,
-        "residency": "",
-        "dawn_frac": 0,
-        "dawn_total": 4,
-        "v3_top_label": "Coloeus monedula_Western Jackdaw",
-        "v3_top_confidence": 0.6096,
-        "perch_top_label": "Coloeus monedula_Western Jackdaw",
-        "perch_top_confidence": 0.163,
         "photo": true
     },
     {
