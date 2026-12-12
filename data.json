@@ -1,5 +1,95 @@
 [
     {
+        "name": "Gray Heron",
+        "he_name": "\u05d0\u05e0\u05e4\u05d4 \u05d0\u05e4\u05d5\u05e8\u05d4",
+        "image": "img/ardea_cinerea-b6070dde.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Grey_Heron_%2854990114762%29_%28cropped%29.jpg",
+            "license": "CC BY-SA 4.0"
+        },
+        "audio": "audio/ardea_cinerea.mp3",
+        "last_seen": "2026-12-12T23:41:23",
+        "week_count": 5,
+        "v2_confidence": 0.9394,
+        "badges": [
+            {
+                "i": "\ud83c\udfe0",
+                "en": "Resident",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
+            },
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
+        "v3_confidence": 0.7442,
+        "perch_confidence": 0.8582,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "Grey Heron",
+            "agrees": true
+        },
+        "sci": "Ardea cinerea",
+        "order": "Pelecaniformes",
+        "family": "Ardeidae",
+        "local": 1338,
+        "residency": "resident",
+        "dawn_frac": 0.0263,
+        "dawn_total": 114,
+        "v3_top_label": "Ardea cinerea_Grey Heron",
+        "v3_top_confidence": 0.7442,
+        "perch_top_label": "Ardea cinerea_Grey Heron",
+        "perch_top_confidence": 0.8582,
+        "photo": true
+    },
+    {
+        "name": "Spur-winged Lapwing",
+        "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
+        "image": "img/vanellus_spinosus-549a8d95.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Spur-winged_lapwing_%28Vanellus_spinosus%29_in_flight.jpg",
+            "license": null
+        },
+        "audio": "audio/vanellus_spinosus.mp3",
+        "last_seen": "2026-12-12T23:21:53",
+        "week_count": 355,
+        "v2_confidence": 0.9997,
+        "badges": [
+            {
+                "i": "\ud83c\udfe0",
+                "en": "Resident",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
+            },
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
+        "v3_confidence": 0.9488,
+        "perch_confidence": 0.3531,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "Spur-winged Lapwing",
+            "agrees": true
+        },
+        "sci": "Vanellus spinosus",
+        "order": "Charadriiformes",
+        "family": "Charadriidae",
+        "local": 7624,
+        "residency": "resident",
+        "dawn_frac": 0.093,
+        "dawn_total": 17809,
+        "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
+        "v3_top_confidence": 0.9488,
+        "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
+        "perch_top_confidence": 0.3531,
+        "photo": true
+    },
+    {
         "name": "Barn Owl",
         "he_name": "\u05ea\u05e0\u05e9\u05de\u05ea \u05dc\u05d1\u05e0\u05d4",
         "image": "img/tyto_alba-4eeb8142.webp",
@@ -47,51 +137,6 @@
         "v3_top_confidence": 0.8618,
         "perch_top_label": "Tyto alba_Western Barn Owl",
         "perch_top_confidence": 0.8305,
-        "photo": true
-    },
-    {
-        "name": "Spur-winged Lapwing",
-        "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
-        "image": "img/vanellus_spinosus-549a8d95.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Spur-winged_lapwing_%28Vanellus_spinosus%29_in_flight.jpg",
-            "license": null
-        },
-        "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-12T21:18:31",
-        "week_count": 473,
-        "v2_confidence": 0.9997,
-        "badges": [
-            {
-                "i": "\ud83c\udfe0",
-                "en": "Resident",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
-            },
-            {
-                "i": "\ud83c\udf0a",
-                "en": "Waterbird",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
-            }
-        ],
-        "v3_confidence": 0.9488,
-        "perch_confidence": 0.3531,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Spur-winged Lapwing",
-            "agrees": true
-        },
-        "sci": "Vanellus spinosus",
-        "order": "Charadriiformes",
-        "family": "Charadriidae",
-        "local": 7624,
-        "residency": "resident",
-        "dawn_frac": 0.0931,
-        "dawn_total": 17806,
-        "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
-        "v3_top_confidence": 0.9488,
-        "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
-        "perch_top_confidence": 0.3531,
         "photo": true
     },
     {
@@ -149,7 +194,7 @@
         },
         "audio": "audio/motacilla_alba.mp3",
         "last_seen": "2026-12-12T16:37:29",
-        "week_count": 225,
+        "week_count": 203,
         "v2_confidence": 0.9981,
         "badges": [
             {
@@ -231,7 +276,7 @@
         },
         "audio": "audio/psittacula_krameri.mp3",
         "last_seen": "2026-12-12T16:21:25",
-        "week_count": 263,
+        "week_count": 245,
         "v2_confidence": 0.9908,
         "badges": [
             {
@@ -271,7 +316,7 @@
         },
         "audio": "audio/acridotheres_tristis.mp3",
         "last_seen": "2026-12-12T15:20:16",
-        "week_count": 33,
+        "week_count": 31,
         "v2_confidence": 0.9867,
         "badges": [
             {
@@ -311,7 +356,7 @@
         },
         "audio": "audio/phylloscopus_collybita.mp3",
         "last_seen": "2026-12-12T15:08:52",
-        "week_count": 220,
+        "week_count": 170,
         "v2_confidence": 0.9969,
         "badges": [
             {
@@ -393,7 +438,7 @@
         },
         "audio": "audio/fringilla_coelebs.mp3",
         "last_seen": "2026-12-12T14:59:58",
-        "week_count": 12,
+        "week_count": 9,
         "v2_confidence": 0.9266,
         "badges": [
             {
@@ -525,7 +570,7 @@
         },
         "audio": "audio/falco_peregrinus.mp3",
         "last_seen": "2026-12-12T13:58:19",
-        "week_count": 2,
+        "week_count": 1,
         "v2_confidence": 0.8118,
         "badges": [
             {
@@ -567,7 +612,7 @@
         },
         "audio": "audio/himantopus_himantopus.mp3",
         "last_seen": "2026-12-12T13:49:49",
-        "week_count": 4,
+        "week_count": 3,
         "v2_confidence": 0.9614,
         "badges": [
             {
@@ -649,7 +694,7 @@
         },
         "audio": "audio/falco_tinnunculus.mp3",
         "last_seen": "2026-12-12T12:59:43",
-        "week_count": 18,
+        "week_count": 16,
         "v2_confidence": 0.9987,
         "badges": [
             {
@@ -823,7 +868,7 @@
         },
         "audio": "audio/phoenicurus_ochruros.mp3",
         "last_seen": "2026-12-12T08:46:25",
-        "week_count": 26,
+        "week_count": 25,
         "v2_confidence": 0.9952,
         "badges": [
             {
@@ -950,7 +995,7 @@
         },
         "audio": "audio/galerida_cristata.mp3",
         "last_seen": "2026-12-12T05:53:03",
-        "week_count": 12,
+        "week_count": 8,
         "v2_confidence": 0.9829,
         "badges": [
             {
@@ -978,51 +1023,6 @@
         "v3_top_confidence": 0.9411,
         "perch_top_label": "Galerida cristata_Crested Lark",
         "perch_top_confidence": 0.625,
-        "photo": true
-    },
-    {
-        "name": "Gray Heron",
-        "he_name": "\u05d0\u05e0\u05e4\u05d4 \u05d0\u05e4\u05d5\u05e8\u05d4",
-        "image": "img/ardea_cinerea-b6070dde.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Grey_Heron_%2854990114762%29_%28cropped%29.jpg",
-            "license": "CC BY-SA 4.0"
-        },
-        "audio": "audio/ardea_cinerea.mp3",
-        "last_seen": "2026-12-12T00:01:32",
-        "week_count": 6,
-        "v2_confidence": 0.9394,
-        "badges": [
-            {
-                "i": "\ud83c\udfe0",
-                "en": "Resident",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
-            },
-            {
-                "i": "\ud83c\udf0a",
-                "en": "Waterbird",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
-            }
-        ],
-        "v3_confidence": 0.7442,
-        "perch_confidence": 0.8582,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Grey Heron",
-            "agrees": true
-        },
-        "sci": "Ardea cinerea",
-        "order": "Pelecaniformes",
-        "family": "Ardeidae",
-        "local": 1338,
-        "residency": "resident",
-        "dawn_frac": 0.0265,
-        "dawn_total": 113,
-        "v3_top_label": "Ardea cinerea_Grey Heron",
-        "v3_top_confidence": 0.7442,
-        "perch_top_label": "Ardea cinerea_Grey Heron",
-        "perch_top_confidence": 0.8582,
         "photo": true
     },
     {
@@ -1813,7 +1813,7 @@
         },
         "audio": "audio/falco_columbarius.mp3",
         "last_seen": "2026-12-08T09:19:40",
-        "week_count": 2,
+        "week_count": 1,
         "v2_confidence": 0.9866,
         "badges": [
             {
@@ -1855,7 +1855,7 @@
         },
         "audio": "audio/panurus_biarmicus.mp3",
         "last_seen": "2026-12-08T05:48:53",
-        "week_count": 8,
+        "week_count": 7,
         "v2_confidence": 0.9665,
         "badges": [
             {
@@ -1987,7 +1987,7 @@
         },
         "audio": "audio/elanus_caeruleus.mp3",
         "last_seen": "2026-12-06T20:31:08",
-        "week_count": 1,
+        "week_count": 0,
         "v2_confidence": 0.8325,
         "badges": [
             {
@@ -2032,7 +2032,7 @@
         },
         "audio": "audio/merops_apiaster.mp3",
         "last_seen": "2026-12-06T12:51:19",
-        "week_count": 1,
+        "week_count": 0,
         "v2_confidence": 0.9985,
         "badges": [
             {
@@ -2069,7 +2069,7 @@
         },
         "audio": "audio/burhinus_oedicnemus.mp3",
         "last_seen": "2026-12-06T05:01:52",
-        "week_count": 4,
+        "week_count": 0,
         "v2_confidence": 0.9974,
         "badges": [
             {
