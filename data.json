@@ -8,8 +8,8 @@
             "license": null
         },
         "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-14T04:59:16",
-        "week_count": 440,
+        "last_seen": "2026-12-14T05:58:33",
+        "week_count": 444,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -36,12 +36,144 @@
         "family": "Charadriidae",
         "local": 7624,
         "residency": "resident",
-        "dawn_frac": 0.0935,
-        "dawn_total": 17963,
+        "dawn_frac": 0.0937,
+        "dawn_total": 17967,
         "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "v3_top_confidence": 0.9488,
         "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "perch_top_confidence": 0.3531,
+        "photo": true
+    },
+    {
+        "name": "Eurasian Hobby",
+        "he_name": "\u05d1\u05d6 \u05e2\u05e6\u05d9\u05dd",
+        "image": "img/falco_subbuteo-b66fa538.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Eurasian_hobby_%28Falco_subbuteo%29_by_Shantanu_Kuveskar.jpg",
+            "license": "CC BY-SA 4.0"
+        },
+        "audio": "audio/falco_subbuteo.mp3",
+        "last_seen": "2026-12-14T05:47:56",
+        "week_count": 1,
+        "v2_confidence": 0.724,
+        "badges": [
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            },
+            {
+                "i": "\ud83e\udd85",
+                "en": "Raptor",
+                "he": "\u05e2\u05d5\u05e3 \u05d3\u05d5\u05e8\u05e1"
+            }
+        ],
+        "v3_confidence": 0.8061,
+        "perch_confidence": 0.2211,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": null,
+        "sci": "Falco subbuteo",
+        "order": "Falconiformes",
+        "family": "Falconidae",
+        "local": 483,
+        "residency": "migrant",
+        "dawn_frac": 0.5,
+        "dawn_total": 2,
+        "v3_top_label": "Falco subbuteo_Eurasian Hobby",
+        "v3_top_confidence": 0.8061,
+        "perch_top_label": "Jynx torquilla_Eurasian Wryneck",
+        "perch_top_confidence": 0.2584,
+        "photo": true
+    },
+    {
+        "name": "Bank Swallow",
+        "he_name": "\u05db\u05d5\u05db\u05d9\u05ea \u05d2\u05d3\u05d5\u05ea",
+        "image": "img/riparia_riparia-ed682a1c.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Sand_martin_%28Riparia_riparia%29%2C_Guidel-Plage%2C_Brittany%2C_France_%2819765483180%29.jpg",
+            "license": null
+        },
+        "audio": "audio/riparia_riparia.mp3",
+        "last_seen": "2026-12-14T05:41:05",
+        "week_count": 9,
+        "v2_confidence": 0.9467,
+        "badges": [
+            {
+                "i": "\u2753",
+                "en": "Low confidence",
+                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
+            },
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            }
+        ],
+        "v3_confidence": 0.0011,
+        "perch_confidence": 0,
+        "v3_agrees": false,
+        "perch_agrees": false,
+        "second_opinion": {
+            "com": "Rose-ringed Parakeet",
+            "agrees": false
+        },
+        "sci": "Riparia riparia",
+        "order": "Passeriformes",
+        "family": "Hirundinidae",
+        "local": 715,
+        "residency": "migrant",
+        "dawn_frac": 0.117,
+        "dawn_total": 94,
+        "v3_top_label": "Psittacula krameri_Rose-ringed Parakeet",
+        "v3_top_confidence": 0.934,
+        "perch_top_label": "Psittacula krameri_Rose-ringed Parakeet",
+        "perch_top_confidence": 0.4453,
+        "photo": true
+    },
+    {
+        "name": "Eurasian Curlew",
+        "he_name": "\u05d7\u05e8\u05de\u05e9\u05d5\u05df \u05d2\u05d3\u05d5\u05dc",
+        "image": "img/numenius_arquata-78c19d11.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Eurasian_Curlew.jpg",
+            "license": "CC BY-SA 2.5"
+        },
+        "audio": "audio/numenius_arquata.mp3",
+        "last_seen": "2026-12-14T05:20:09",
+        "week_count": 1,
+        "v2_confidence": 0.8587,
+        "badges": [
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            },
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
+        "v3_confidence": 0.6272,
+        "perch_confidence": 0.2868,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "Eurasian Curlew",
+            "agrees": true
+        },
+        "sci": "Numenius arquata",
+        "order": "Charadriiformes",
+        "family": "Scolopacidae",
+        "local": 26,
+        "residency": "migrant",
+        "dawn_frac": 0.5,
+        "dawn_total": 2,
+        "v3_top_label": "Numenius arquata_Eurasian Curlew",
+        "v3_top_confidence": 0.6272,
+        "perch_top_label": "Numenius arquata_Eurasian Curlew",
+        "perch_top_confidence": 0.2868,
         "photo": true
     },
     {
@@ -812,51 +944,6 @@
         "v3_top_confidence": 0.7442,
         "perch_top_label": "Ardea cinerea_Grey Heron",
         "perch_top_confidence": 0.8582,
-        "photo": true
-    },
-    {
-        "name": "Bank Swallow",
-        "he_name": "\u05db\u05d5\u05db\u05d9\u05ea \u05d2\u05d3\u05d5\u05ea",
-        "image": "img/riparia_riparia-ed682a1c.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Sand_martin_%28Riparia_riparia%29%2C_Guidel-Plage%2C_Brittany%2C_France_%2819765483180%29.jpg",
-            "license": null
-        },
-        "audio": "audio/riparia_riparia.mp3",
-        "last_seen": "2026-12-12T17:00:01",
-        "week_count": 8,
-        "v2_confidence": 0.9467,
-        "badges": [
-            {
-                "i": "\u2753",
-                "en": "Low confidence",
-                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
-            },
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            }
-        ],
-        "v3_confidence": 0.0011,
-        "perch_confidence": 0,
-        "v3_agrees": false,
-        "perch_agrees": false,
-        "second_opinion": {
-            "com": "Rose-ringed Parakeet",
-            "agrees": false
-        },
-        "sci": "Riparia riparia",
-        "order": "Passeriformes",
-        "family": "Hirundinidae",
-        "local": 715,
-        "residency": "migrant",
-        "dawn_frac": 0.1075,
-        "dawn_total": 93,
-        "v3_top_label": "Psittacula krameri_Rose-ringed Parakeet",
-        "v3_top_confidence": 0.934,
-        "perch_top_label": "Psittacula krameri_Rose-ringed Parakeet",
-        "perch_top_confidence": 0.4453,
         "photo": true
     },
     {
@@ -6808,48 +6895,6 @@
         "photo": true
     },
     {
-        "name": "Eurasian Hobby",
-        "he_name": "\u05d1\u05d6 \u05e2\u05e6\u05d9\u05dd",
-        "image": "img/falco_subbuteo-b66fa538.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Eurasian_hobby_%28Falco_subbuteo%29_by_Shantanu_Kuveskar.jpg",
-            "license": "CC BY-SA 4.0"
-        },
-        "audio": "audio/falco_subbuteo.mp3",
-        "last_seen": "2026-04-27T00:26:36",
-        "week_count": 0,
-        "v2_confidence": 0.724,
-        "badges": [
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            },
-            {
-                "i": "\ud83e\udd85",
-                "en": "Raptor",
-                "he": "\u05e2\u05d5\u05e3 \u05d3\u05d5\u05e8\u05e1"
-            }
-        ],
-        "v3_confidence": 0.8061,
-        "perch_confidence": 0.2211,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": null,
-        "sci": "Falco subbuteo",
-        "order": "Falconiformes",
-        "family": "Falconidae",
-        "local": 483,
-        "residency": "migrant",
-        "dawn_frac": 0,
-        "dawn_total": 1,
-        "v3_top_label": "Falco subbuteo_Eurasian Hobby",
-        "v3_top_confidence": 0.8061,
-        "perch_top_label": "Jynx torquilla_Eurasian Wryneck",
-        "perch_top_confidence": 0.2584,
-        "photo": true
-    },
-    {
         "name": "Common Snipe",
         "he_name": "\u05d7\u05e8\u05d8\u05d5\u05de\u05d9\u05ea \u05d1\u05d9\u05e6\u05d5\u05ea",
         "image": "img/gallinago_gallinago-77d049b4.webp",
@@ -6966,51 +7011,6 @@
         "v3_top_confidence": 0.5984,
         "perch_top_label": "Apus pallidus_Pallid Swift",
         "perch_top_confidence": 0.8544,
-        "photo": true
-    },
-    {
-        "name": "Eurasian Curlew",
-        "he_name": "\u05d7\u05e8\u05de\u05e9\u05d5\u05df \u05d2\u05d3\u05d5\u05dc",
-        "image": "img/numenius_arquata-78c19d11.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Eurasian_Curlew.jpg",
-            "license": "CC BY-SA 2.5"
-        },
-        "audio": "audio/numenius_arquata.mp3",
-        "last_seen": "2026-04-11T04:05:00",
-        "week_count": 0,
-        "v2_confidence": 0.8587,
-        "badges": [
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            },
-            {
-                "i": "\ud83c\udf0a",
-                "en": "Waterbird",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
-            }
-        ],
-        "v3_confidence": 0.6272,
-        "perch_confidence": 0.2868,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Eurasian Curlew",
-            "agrees": true
-        },
-        "sci": "Numenius arquata",
-        "order": "Charadriiformes",
-        "family": "Scolopacidae",
-        "local": 26,
-        "residency": "migrant",
-        "dawn_frac": 0,
-        "dawn_total": 1,
-        "v3_top_label": "Numenius arquata_Eurasian Curlew",
-        "v3_top_confidence": 0.6272,
-        "perch_top_label": "Numenius arquata_Eurasian Curlew",
-        "perch_top_confidence": 0.2868,
         "photo": true
     }
 ]
