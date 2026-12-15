@@ -1,5 +1,52 @@
 [
     {
+        "name": "Common Buzzard",
+        "he_name": "\u05e2\u05e7\u05d1 \u05d7\u05d5\u05e8\u05e3",
+        "image": "img/buteo_buteo-6dc86703.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Steppe_buzzard_%28Buteo_buteo_vulpinus%29.jpg",
+            "license": "CC BY-SA 4.0"
+        },
+        "audio": "audio/buteo_buteo.mp3",
+        "last_seen": "2026-12-15T22:18:36",
+        "week_count": 2,
+        "v2_confidence": 0.9793,
+        "badges": [
+            {
+                "i": "\u2753",
+                "en": "Low confidence",
+                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
+            },
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            },
+            {
+                "i": "\ud83e\udd85",
+                "en": "Raptor",
+                "he": "\u05e2\u05d5\u05e3 \u05d3\u05d5\u05e8\u05e1"
+            }
+        ],
+        "v3_confidence": 0.0019,
+        "perch_confidence": 0,
+        "v3_agrees": false,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Buteo buteo",
+        "order": "Accipitriformes",
+        "family": "Accipitridae",
+        "local": 6371,
+        "residency": "migrant",
+        "dawn_frac": 0.0714,
+        "dawn_total": 42,
+        "v3_top_label": "Vulpes vulpes_Red Fox",
+        "v3_top_confidence": 0.6915,
+        "perch_top_label": "Macropygia phasianella_Brown Cuckoo-Dove",
+        "perch_top_confidence": 0.0648,
+        "photo": true
+    },
+    {
         "name": "Spur-winged Lapwing",
         "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
         "image": "img/vanellus_spinosus-549a8d95.webp",
@@ -1014,53 +1061,6 @@
         "v3_top_confidence": 0.9523,
         "perch_top_label": "Acridotheres tristis_Common Myna",
         "perch_top_confidence": 0.4667,
-        "photo": true
-    },
-    {
-        "name": "Common Buzzard",
-        "he_name": "\u05e2\u05e7\u05d1 \u05d7\u05d5\u05e8\u05e3",
-        "image": "img/buteo_buteo-6dc86703.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Steppe_buzzard_%28Buteo_buteo_vulpinus%29.jpg",
-            "license": "CC BY-SA 4.0"
-        },
-        "audio": "audio/buteo_buteo.mp3",
-        "last_seen": "2026-12-15T06:40:52",
-        "week_count": 1,
-        "v2_confidence": 0.9793,
-        "badges": [
-            {
-                "i": "\u2753",
-                "en": "Low confidence",
-                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
-            },
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            },
-            {
-                "i": "\ud83e\udd85",
-                "en": "Raptor",
-                "he": "\u05e2\u05d5\u05e3 \u05d3\u05d5\u05e8\u05e1"
-            }
-        ],
-        "v3_confidence": 0.0019,
-        "perch_confidence": 0,
-        "v3_agrees": false,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Buteo buteo",
-        "order": "Accipitriformes",
-        "family": "Accipitridae",
-        "local": 6371,
-        "residency": "migrant",
-        "dawn_frac": 0.0732,
-        "dawn_total": 41,
-        "v3_top_label": "Vulpes vulpes_Red Fox",
-        "v3_top_confidence": 0.6915,
-        "perch_top_label": "Macropygia phasianella_Brown Cuckoo-Dove",
-        "perch_top_confidence": 0.0648,
         "photo": true
     },
     {
