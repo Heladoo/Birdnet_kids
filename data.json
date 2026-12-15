@@ -1,5 +1,97 @@
 [
     {
+        "name": "Graylag Goose",
+        "he_name": "\u05d0\u05d5\u05d5\u05d6 \u05d0\u05e4\u05d5\u05e8",
+        "image": "img/anser_anser-22bb8805.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Greylag_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg",
+            "license": "CC BY-SA 3.0"
+        },
+        "audio": "audio/anser_anser.mp3",
+        "last_seen": "2026-12-15T23:18:40",
+        "week_count": 1,
+        "v2_confidence": 0.8807,
+        "badges": [
+            {
+                "i": "\u2753",
+                "en": "Low confidence",
+                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
+            },
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            },
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
+        "v3_confidence": 0.004,
+        "perch_confidence": 0.0395,
+        "v3_agrees": false,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Anser anser",
+        "order": "Anseriformes",
+        "family": "Anatidae",
+        "local": 13,
+        "residency": "migrant",
+        "dawn_frac": 0,
+        "dawn_total": 12,
+        "v3_top_label": "Tachymarptis melba_Alpine Swift",
+        "v3_top_confidence": 0.078,
+        "perch_top_label": "Phasianus colchicus_Common Pheasant",
+        "perch_top_confidence": 0.3889,
+        "photo": true
+    },
+    {
+        "name": "Spur-winged Lapwing",
+        "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
+        "image": "img/vanellus_spinosus-549a8d95.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Spur-winged_lapwing_%28Vanellus_spinosus%29_in_flight.jpg",
+            "license": null
+        },
+        "audio": "audio/vanellus_spinosus.mp3",
+        "last_seen": "2026-12-15T23:16:21",
+        "week_count": 495,
+        "v2_confidence": 0.9997,
+        "badges": [
+            {
+                "i": "\ud83c\udfe0",
+                "en": "Resident",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
+            },
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
+        "v3_confidence": 0.9488,
+        "perch_confidence": 0.3531,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "Spur-winged Lapwing",
+            "agrees": true
+        },
+        "sci": "Vanellus spinosus",
+        "order": "Charadriiformes",
+        "family": "Charadriidae",
+        "local": 7624,
+        "residency": "resident",
+        "dawn_frac": 0.0929,
+        "dawn_total": 18147,
+        "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
+        "v3_top_confidence": 0.9488,
+        "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
+        "perch_top_confidence": 0.3531,
+        "photo": true
+    },
+    {
         "name": "Common Buzzard",
         "he_name": "\u05e2\u05e7\u05d1 \u05d7\u05d5\u05e8\u05e3",
         "image": "img/buteo_buteo-6dc86703.webp",
@@ -47,51 +139,6 @@
         "photo": true
     },
     {
-        "name": "Spur-winged Lapwing",
-        "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
-        "image": "img/vanellus_spinosus-549a8d95.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Spur-winged_lapwing_%28Vanellus_spinosus%29_in_flight.jpg",
-            "license": null
-        },
-        "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-15T20:40:32",
-        "week_count": 567,
-        "v2_confidence": 0.9997,
-        "badges": [
-            {
-                "i": "\ud83c\udfe0",
-                "en": "Resident",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
-            },
-            {
-                "i": "\ud83c\udf0a",
-                "en": "Waterbird",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
-            }
-        ],
-        "v3_confidence": 0.9488,
-        "perch_confidence": 0.3531,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Spur-winged Lapwing",
-            "agrees": true
-        },
-        "sci": "Vanellus spinosus",
-        "order": "Charadriiformes",
-        "family": "Charadriidae",
-        "local": 7624,
-        "residency": "resident",
-        "dawn_frac": 0.0929,
-        "dawn_total": 18146,
-        "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
-        "v3_top_confidence": 0.9488,
-        "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
-        "perch_top_confidence": 0.3531,
-        "photo": true
-    },
-    {
         "name": "White Wagtail",
         "he_name": "\u05e0\u05d7\u05dc\u05d9\u05d0\u05dc\u05d9 \u05dc\u05d1\u05df",
         "image": "img/motacilla_alba-48fa0224.webp",
@@ -101,7 +148,7 @@
         },
         "audio": "audio/motacilla_alba.mp3",
         "last_seen": "2026-12-15T16:28:36",
-        "week_count": 286,
+        "week_count": 262,
         "v2_confidence": 0.9981,
         "badges": [
             {
@@ -141,7 +188,7 @@
         },
         "audio": "audio/phylloscopus_collybita.mp3",
         "last_seen": "2026-12-15T16:11:12",
-        "week_count": 255,
+        "week_count": 231,
         "v2_confidence": 0.9969,
         "badges": [
             {
@@ -181,7 +228,7 @@
         },
         "audio": "audio/psittacula_krameri.mp3",
         "last_seen": "2026-12-15T15:55:47",
-        "week_count": 324,
+        "week_count": 309,
         "v2_confidence": 0.9908,
         "badges": [
             {
@@ -306,7 +353,7 @@
         },
         "audio": "audio/falco_tinnunculus.mp3",
         "last_seen": "2026-12-15T14:58:19",
-        "week_count": 19,
+        "week_count": 18,
         "v2_confidence": 0.9987,
         "badges": [
             {
@@ -866,7 +913,7 @@
         },
         "audio": "audio/phoenicurus_ochruros.mp3",
         "last_seen": "2026-12-15T09:21:35",
-        "week_count": 22,
+        "week_count": 19,
         "v2_confidence": 0.9952,
         "badges": [
             {
@@ -953,7 +1000,7 @@
         },
         "audio": "audio/motacilla_cinerea.mp3",
         "last_seen": "2026-12-15T08:47:07",
-        "week_count": 3,
+        "week_count": 2,
         "v2_confidence": 0.9512,
         "badges": [
             {
@@ -1118,7 +1165,7 @@
         },
         "audio": "audio/tyto_alba.mp3",
         "last_seen": "2026-12-15T05:19:01",
-        "week_count": 6,
+        "week_count": 5,
         "v2_confidence": 0.9993,
         "badges": [
             {
@@ -1332,7 +1379,7 @@
         },
         "audio": "audio/garrulus_glandarius.mp3",
         "last_seen": "2026-12-14T15:40:15",
-        "week_count": 13,
+        "week_count": 10,
         "v2_confidence": 0.9826,
         "badges": [
             {
@@ -1531,7 +1578,7 @@
         },
         "audio": "audio/riparia_riparia.mp3",
         "last_seen": "2026-12-14T05:41:05",
-        "week_count": 6,
+        "week_count": 5,
         "v2_confidence": 0.9467,
         "badges": [
             {
@@ -2126,7 +2173,7 @@
         },
         "audio": "audio/strix_aluco.mp3",
         "last_seen": "2026-12-10T18:38:32",
-        "week_count": 5,
+        "week_count": 3,
         "v2_confidence": 0.894,
         "badges": [
             {
@@ -2255,7 +2302,7 @@
         },
         "audio": "audio/alopochen_aegyptiaca.mp3",
         "last_seen": "2026-12-10T10:29:52",
-        "week_count": 19,
+        "week_count": 15,
         "v2_confidence": 0.9706,
         "badges": [
             {
@@ -2292,7 +2339,7 @@
         },
         "audio": "audio/turdus_pilaris.mp3",
         "last_seen": "2026-12-09T22:33:15",
-        "week_count": 1,
+        "week_count": 0,
         "v2_confidence": 0.9668,
         "badges": [
             {
@@ -2329,7 +2376,7 @@
         },
         "audio": "audio/delichon_urbicum.mp3",
         "last_seen": "2026-12-09T22:21:58",
-        "week_count": 1,
+        "week_count": 0,
         "v2_confidence": 0.9778,
         "badges": [
             {
@@ -2374,7 +2421,7 @@
         },
         "audio": "audio/corvus_cornix.mp3",
         "last_seen": "2026-12-09T15:00:26",
-        "week_count": 1,
+        "week_count": 0,
         "v2_confidence": 0.8662,
         "badges": [
             {
@@ -2414,7 +2461,7 @@
         },
         "audio": "audio/pyrrhocorax_pyrrhocorax.mp3",
         "last_seen": "2026-12-09T09:19:29",
-        "week_count": 1,
+        "week_count": 0,
         "v2_confidence": 0.9573,
         "badges": [
             {
@@ -4598,53 +4645,6 @@
         "v3_top_confidence": 0.5958,
         "perch_top_label": "Apus apus_Common Swift",
         "perch_top_confidence": 0.1085,
-        "photo": true
-    },
-    {
-        "name": "Graylag Goose",
-        "he_name": "\u05d0\u05d5\u05d5\u05d6 \u05d0\u05e4\u05d5\u05e8",
-        "image": "img/anser_anser-22bb8805.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Greylag_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg",
-            "license": "CC BY-SA 3.0"
-        },
-        "audio": "audio/anser_anser.mp3",
-        "last_seen": "2026-11-12T01:07:52",
-        "week_count": 0,
-        "v2_confidence": 0.8807,
-        "badges": [
-            {
-                "i": "\u2753",
-                "en": "Low confidence",
-                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
-            },
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            },
-            {
-                "i": "\ud83c\udf0a",
-                "en": "Waterbird",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
-            }
-        ],
-        "v3_confidence": 0.004,
-        "perch_confidence": 0.0395,
-        "v3_agrees": false,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Anser anser",
-        "order": "Anseriformes",
-        "family": "Anatidae",
-        "local": 13,
-        "residency": "migrant",
-        "dawn_frac": 0,
-        "dawn_total": 11,
-        "v3_top_label": "Tachymarptis melba_Alpine Swift",
-        "v3_top_confidence": 0.078,
-        "perch_top_label": "Phasianus colchicus_Common Pheasant",
-        "perch_top_confidence": 0.3889,
         "photo": true
     },
     {
