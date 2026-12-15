@@ -1,5 +1,50 @@
 [
     {
+        "name": "Green-winged Teal",
+        "he_name": "\u05e9\u05e8\u05e9\u05d9\u05e8 \u05de\u05e6\u05d5\u05d9",
+        "image": "img/anas_crecca-e2d119e3.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Eurasian_teal_%28Anas_crecca%29_Photograph_by_Shantanu_Kuveskar.jpg",
+            "license": "CC BY-SA 4.0"
+        },
+        "audio": "audio/anas_crecca.mp3",
+        "last_seen": "2026-12-15T04:42:16",
+        "week_count": 2,
+        "v2_confidence": 0.9534,
+        "badges": [
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            },
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
+        "v3_confidence": 0.4616,
+        "perch_confidence": 0.709,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "Eurasian Teal",
+            "agrees": true
+        },
+        "sci": "Anas crecca",
+        "order": "Anseriformes",
+        "family": "Anatidae",
+        "local": 3177,
+        "residency": "migrant",
+        "dawn_frac": 0.1905,
+        "dawn_total": 42,
+        "v3_top_label": "Anas crecca_Eurasian Teal",
+        "v3_top_confidence": 0.4616,
+        "perch_top_label": "Anas crecca_Eurasian Teal",
+        "perch_top_confidence": 0.709,
+        "photo": true
+    },
+    {
         "name": "Spur-winged Lapwing",
         "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
         "image": "img/vanellus_spinosus-549a8d95.webp",
@@ -828,51 +873,6 @@
         "v3_top_confidence": 0.6272,
         "perch_top_label": "Numenius arquata_Eurasian Curlew",
         "perch_top_confidence": 0.2868,
-        "photo": true
-    },
-    {
-        "name": "Green-winged Teal",
-        "he_name": "\u05e9\u05e8\u05e9\u05d9\u05e8 \u05de\u05e6\u05d5\u05d9",
-        "image": "img/anas_crecca-e2d119e3.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Eurasian_teal_%28Anas_crecca%29_Photograph_by_Shantanu_Kuveskar.jpg",
-            "license": "CC BY-SA 4.0"
-        },
-        "audio": "audio/anas_crecca.mp3",
-        "last_seen": "2026-12-13T19:14:19",
-        "week_count": 1,
-        "v2_confidence": 0.9534,
-        "badges": [
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            },
-            {
-                "i": "\ud83c\udf0a",
-                "en": "Waterbird",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
-            }
-        ],
-        "v3_confidence": 0.4616,
-        "perch_confidence": 0.709,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Eurasian Teal",
-            "agrees": true
-        },
-        "sci": "Anas crecca",
-        "order": "Anseriformes",
-        "family": "Anatidae",
-        "local": 3177,
-        "residency": "migrant",
-        "dawn_frac": 0.1707,
-        "dawn_total": 41,
-        "v3_top_label": "Anas crecca_Eurasian Teal",
-        "v3_top_confidence": 0.4616,
-        "perch_top_label": "Anas crecca_Eurasian Teal",
-        "perch_top_confidence": 0.709,
         "photo": true
     },
     {
