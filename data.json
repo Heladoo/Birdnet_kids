@@ -1,5 +1,50 @@
 [
     {
+        "name": "Black-winged Kite",
+        "he_name": "\u05d3\u05d0\u05d4 \u05e9\u05d7\u05d5\u05e8\u05ea-\u05db\u05ea\u05e3",
+        "image": "img/elanus_caeruleus-e995570f.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Black-winged_Kite_in_Tal_Chhapar_Sanctuary_November_2025_by_Tisha_Mukherjee_03.jpg",
+            "license": "CC BY-SA 4.0"
+        },
+        "audio": "audio/elanus_caeruleus.mp3",
+        "last_seen": "2026-12-17T21:42:27",
+        "week_count": 2,
+        "v2_confidence": 0.869,
+        "badges": [
+            {
+                "i": "\ud83c\udfe0",
+                "en": "Resident",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
+            },
+            {
+                "i": "\ud83e\udd85",
+                "en": "Raptor",
+                "he": "\u05e2\u05d5\u05e3 \u05d3\u05d5\u05e8\u05e1"
+            }
+        ],
+        "v3_confidence": 0.7893,
+        "perch_confidence": 0.2304,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "Black-winged Kite",
+            "agrees": true
+        },
+        "sci": "Elanus caeruleus",
+        "order": "Accipitriformes",
+        "family": "Accipitridae",
+        "local": 5998,
+        "residency": "resident",
+        "dawn_frac": 0,
+        "dawn_total": 4,
+        "v3_top_label": "Elanus caeruleus_Black-winged Kite",
+        "v3_top_confidence": 0.7893,
+        "perch_top_label": "Elanus caeruleus_Black-winged Kite",
+        "perch_top_confidence": 0.2304,
+        "photo": true
+    },
+    {
         "name": "Spur-winged Lapwing",
         "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
         "image": "img/vanellus_spinosus-549a8d95.webp",
@@ -8,8 +53,8 @@
             "license": null
         },
         "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-17T20:20:00",
-        "week_count": 604,
+        "last_seen": "2026-12-17T21:24:10",
+        "week_count": 605,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -37,7 +82,7 @@
         "local": 7624,
         "residency": "resident",
         "dawn_frac": 0.0927,
-        "dawn_total": 18294,
+        "dawn_total": 18295,
         "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "v3_top_confidence": 0.9488,
         "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
@@ -2752,51 +2797,6 @@
         "v3_top_confidence": 0.2696,
         "perch_top_label": "Agelaius phoeniceus_Red-winged Blackbird",
         "perch_top_confidence": 0.1165,
-        "photo": true
-    },
-    {
-        "name": "Black-winged Kite",
-        "he_name": "\u05d3\u05d0\u05d4 \u05e9\u05d7\u05d5\u05e8\u05ea-\u05db\u05ea\u05e3",
-        "image": "img/elanus_caeruleus-e995570f.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Black-winged_Kite_in_Tal_Chhapar_Sanctuary_November_2025_by_Tisha_Mukherjee_03.jpg",
-            "license": "CC BY-SA 4.0"
-        },
-        "audio": "audio/elanus_caeruleus.mp3",
-        "last_seen": "2026-12-06T20:31:08",
-        "week_count": 0,
-        "v2_confidence": 0.8325,
-        "badges": [
-            {
-                "i": "\ud83c\udfe0",
-                "en": "Resident",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
-            },
-            {
-                "i": "\ud83e\udd85",
-                "en": "Raptor",
-                "he": "\u05e2\u05d5\u05e3 \u05d3\u05d5\u05e8\u05e1"
-            }
-        ],
-        "v3_confidence": 0.7893,
-        "perch_confidence": 0.2304,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Black-winged Kite",
-            "agrees": true
-        },
-        "sci": "Elanus caeruleus",
-        "order": "Accipitriformes",
-        "family": "Accipitridae",
-        "local": 5998,
-        "residency": "resident",
-        "dawn_frac": 0,
-        "dawn_total": 2,
-        "v3_top_label": "Elanus caeruleus_Black-winged Kite",
-        "v3_top_confidence": 0.7893,
-        "perch_top_label": "Elanus caeruleus_Black-winged Kite",
-        "perch_top_confidence": 0.2304,
         "photo": true
     },
     {
