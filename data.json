@@ -8,8 +8,8 @@
             "license": null
         },
         "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-18T08:51:50",
-        "week_count": 558,
+        "last_seen": "2026-12-18T09:59:06",
+        "week_count": 559,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -37,11 +37,51 @@
         "local": 7624,
         "residency": "resident",
         "dawn_frac": 0.0929,
-        "dawn_total": 18319,
+        "dawn_total": 18320,
         "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "v3_top_confidence": 0.9488,
         "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "perch_top_confidence": 0.3531,
+        "photo": true
+    },
+    {
+        "name": "White Wagtail",
+        "he_name": "\u05e0\u05d7\u05dc\u05d9\u05d0\u05dc\u05d9 \u05dc\u05d1\u05df",
+        "image": "img/motacilla_alba-48fa0224.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:20180415_015_Winterswijk_Witte_kwikstaart_%2840785272624%29.jpg",
+            "license": null
+        },
+        "audio": "audio/motacilla_alba.mp3",
+        "last_seen": "2026-12-18T09:39:12",
+        "week_count": 247,
+        "v2_confidence": 0.9981,
+        "badges": [
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            }
+        ],
+        "v3_confidence": 0.9372,
+        "perch_confidence": 0.4765,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "White Wagtail",
+            "agrees": true
+        },
+        "sci": "Motacilla alba",
+        "order": "Passeriformes",
+        "family": "Motacillidae",
+        "local": 6392,
+        "residency": "migrant",
+        "dawn_frac": 0.0644,
+        "dawn_total": 3974,
+        "v3_top_label": "Motacilla alba_White Wagtail",
+        "v3_top_confidence": 0.9372,
+        "perch_top_label": "Motacilla alba_White Wagtail",
+        "perch_top_confidence": 0.4765,
         "photo": true
     },
     {
@@ -53,8 +93,8 @@
             "license": null
         },
         "audio": "audio/psittacula_krameri.mp3",
-        "last_seen": "2026-12-18T08:43:58",
-        "week_count": 311,
+        "last_seen": "2026-12-18T09:20:03",
+        "week_count": 322,
         "v2_confidence": 0.9908,
         "badges": [
             {
@@ -77,7 +117,7 @@
         "local": 5606,
         "residency": "resident",
         "dawn_frac": 0.0202,
-        "dawn_total": 9111,
+        "dawn_total": 9122,
         "v3_top_label": "Psittacula krameri_Rose-ringed Parakeet",
         "v3_top_confidence": 0.9194,
         "perch_top_label": "Psittacula krameri_Rose-ringed Parakeet",
@@ -85,43 +125,50 @@
         "photo": true
     },
     {
-        "name": "White Wagtail",
-        "he_name": "\u05e0\u05d7\u05dc\u05d9\u05d0\u05dc\u05d9 \u05dc\u05d1\u05df",
-        "image": "img/motacilla_alba-48fa0224.webp",
+        "name": "Redwing",
+        "he_name": "\u05e7\u05d9\u05db\u05dc\u05d9 \u05dc\u05d1\u05df-\u05d2\u05d1\u05d4",
+        "image": "img/turdus_iliacus-75536ead.webp",
         "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:20180415_015_Winterswijk_Witte_kwikstaart_%2840785272624%29.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File:Redwing_Turdus_iliacus.jpg",
             "license": null
         },
-        "audio": "audio/motacilla_alba.mp3",
-        "last_seen": "2026-12-18T08:28:35",
-        "week_count": 244,
-        "v2_confidence": 0.9981,
+        "audio": "audio/turdus_iliacus.mp3",
+        "last_seen": "2026-12-18T09:00:56",
+        "week_count": 1,
+        "v2_confidence": 0.8468,
         "badges": [
+            {
+                "i": "\u2753",
+                "en": "Low confidence",
+                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
+            },
             {
                 "i": "\u2708\ufe0f",
                 "en": "Migrant",
                 "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            },
+            {
+                "i": "\ud83d\udc8e",
+                "en": "Rare",
+                "he": "\u05e0\u05d3\u05d9\u05e8\u05d4"
             }
         ],
-        "v3_confidence": 0.9372,
-        "perch_confidence": 0.4765,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "White Wagtail",
-            "agrees": true
-        },
-        "sci": "Motacilla alba",
+        "v3_confidence": 0.0041,
+        "perch_confidence": 0,
+        "v3_agrees": false,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Turdus iliacus",
         "order": "Passeriformes",
-        "family": "Motacillidae",
-        "local": 6392,
+        "family": "Turdidae",
+        "local": 7,
         "residency": "migrant",
-        "dawn_frac": 0.0645,
-        "dawn_total": 3971,
-        "v3_top_label": "Motacilla alba_White Wagtail",
-        "v3_top_confidence": 0.9372,
-        "perch_top_label": "Motacilla alba_White Wagtail",
-        "perch_top_confidence": 0.4765,
+        "dawn_frac": 0,
+        "dawn_total": 5,
+        "v3_top_label": "Mimus polyglottos_Northern Mockingbird",
+        "v3_top_confidence": 0.3717,
+        "perch_top_label": "Vehicle_Vehicle",
+        "perch_top_confidence": 0.0509,
         "photo": true
     },
     {
@@ -3763,53 +3810,6 @@
         "v3_top_confidence": 0.0556,
         "perch_top_label": "Buteo lineatus_Red-shouldered Hawk",
         "perch_top_confidence": 0.0863,
-        "photo": true
-    },
-    {
-        "name": "Redwing",
-        "he_name": "\u05e7\u05d9\u05db\u05dc\u05d9 \u05dc\u05d1\u05df-\u05d2\u05d1\u05d4",
-        "image": "img/turdus_iliacus-75536ead.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Redwing_Turdus_iliacus.jpg",
-            "license": null
-        },
-        "audio": "audio/turdus_iliacus.mp3",
-        "last_seen": "2026-11-22T08:09:54",
-        "week_count": 0,
-        "v2_confidence": 0.8468,
-        "badges": [
-            {
-                "i": "\u2753",
-                "en": "Low confidence",
-                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
-            },
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            },
-            {
-                "i": "\ud83d\udc8e",
-                "en": "Rare",
-                "he": "\u05e0\u05d3\u05d9\u05e8\u05d4"
-            }
-        ],
-        "v3_confidence": 0.0041,
-        "perch_confidence": 0,
-        "v3_agrees": false,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Turdus iliacus",
-        "order": "Passeriformes",
-        "family": "Turdidae",
-        "local": 7,
-        "residency": "migrant",
-        "dawn_frac": 0,
-        "dawn_total": 4,
-        "v3_top_label": "Mimus polyglottos_Northern Mockingbird",
-        "v3_top_confidence": 0.3717,
-        "perch_top_label": "Vehicle_Vehicle",
-        "perch_top_confidence": 0.0509,
         "photo": true
     },
     {
