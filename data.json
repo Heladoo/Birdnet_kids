@@ -1,5 +1,47 @@
 [
     {
+        "name": "Common Snipe",
+        "he_name": "\u05d7\u05e8\u05d8\u05d5\u05de\u05d9\u05ea \u05d1\u05d9\u05e6\u05d5\u05ea",
+        "image": "img/gallinago_gallinago-77d049b4.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Common_snipe_%28Gallinago_gallinago%29_2022.jpg",
+            "license": null
+        },
+        "audio": "audio/gallinago_gallinago.mp3",
+        "last_seen": "2026-12-22T18:44:42",
+        "week_count": 1,
+        "v2_confidence": 0.7993,
+        "badges": [
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            },
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
+        "v3_confidence": 0.6968,
+        "perch_confidence": 0,
+        "v3_agrees": true,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Gallinago gallinago",
+        "order": "Charadriiformes",
+        "family": "Scolopacidae",
+        "local": 1562,
+        "residency": "migrant",
+        "dawn_frac": 0,
+        "dawn_total": 2,
+        "v3_top_label": "Gallinago gallinago_Common Snipe",
+        "v3_top_confidence": 0.6968,
+        "perch_top_label": "Gryllus bimaculatus_Gryllus bimaculatus",
+        "perch_top_confidence": 0.1022,
+        "photo": true
+    },
+    {
         "name": "Spur-winged Lapwing",
         "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
         "image": "img/vanellus_spinosus-549a8d95.webp",
@@ -6934,48 +6976,6 @@
         "v3_top_confidence": 0.9452,
         "perch_top_label": "Streptopelia turtur_European Turtle Dove",
         "perch_top_confidence": 0.7031,
-        "photo": true
-    },
-    {
-        "name": "Common Snipe",
-        "he_name": "\u05d7\u05e8\u05d8\u05d5\u05de\u05d9\u05ea \u05d1\u05d9\u05e6\u05d5\u05ea",
-        "image": "img/gallinago_gallinago-77d049b4.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Common_snipe_%28Gallinago_gallinago%29_2022.jpg",
-            "license": null
-        },
-        "audio": "audio/gallinago_gallinago.mp3",
-        "last_seen": "2026-04-22T23:25:30",
-        "week_count": 0,
-        "v2_confidence": 0.755,
-        "badges": [
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            },
-            {
-                "i": "\ud83c\udf0a",
-                "en": "Waterbird",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
-            }
-        ],
-        "v3_confidence": 0.6968,
-        "perch_confidence": 0,
-        "v3_agrees": true,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Gallinago gallinago",
-        "order": "Charadriiformes",
-        "family": "Scolopacidae",
-        "local": 1562,
-        "residency": "migrant",
-        "dawn_frac": 0,
-        "dawn_total": 1,
-        "v3_top_label": "Gallinago gallinago_Common Snipe",
-        "v3_top_confidence": 0.6968,
-        "perch_top_label": "Gryllus bimaculatus_Gryllus bimaculatus",
-        "perch_top_confidence": 0.1022,
         "photo": true
     },
     {
