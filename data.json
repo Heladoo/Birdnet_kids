@@ -8,8 +8,8 @@
             "license": null
         },
         "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-22T04:57:19",
-        "week_count": 420,
+        "last_seen": "2026-12-22T05:54:23",
+        "week_count": 424,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -36,8 +36,8 @@
         "family": "Charadriidae",
         "local": 7624,
         "residency": "resident",
-        "dawn_frac": 0.092,
-        "dawn_total": 18567,
+        "dawn_frac": 0.0922,
+        "dawn_total": 18571,
         "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "v3_top_confidence": 0.9488,
         "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
@@ -47,22 +47,31 @@
     {
         "name": "Mallard",
         "he_name": null,
-        "image": null,
-        "credit": null,
+        "image": "img/anas_platyrhynchos-b77b163c.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female_quadrat.jpg",
+            "license": null
+        },
         "audio": "audio/anas_platyrhynchos.mp3",
         "last_seen": "2026-12-22T04:34:55",
         "week_count": 5,
         "v2_confidence": 0.7543,
-        "badges": [],
+        "badges": [
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
         "v3_confidence": null,
         "perch_confidence": null,
         "v3_agrees": null,
         "perch_agrees": null,
         "second_opinion": null,
         "sci": "Anas platyrhynchos",
-        "order": "",
-        "family": "",
-        "local": null,
+        "order": "Anseriformes",
+        "family": "Anatidae",
+        "local": 5390,
         "residency": "",
         "dawn_frac": 0.2,
         "dawn_total": 5,
@@ -70,7 +79,7 @@
         "v3_top_confidence": null,
         "perch_top_label": null,
         "perch_top_confidence": null,
-        "photo": false
+        "photo": true
     },
     {
         "name": "Graylag Goose",
