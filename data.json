@@ -1,5 +1,42 @@
 [
     {
+        "name": "Fieldfare",
+        "he_name": "\u05e7\u05d9\u05db\u05dc\u05d9 \u05d0\u05e4\u05d5\u05e8",
+        "image": "img/turdus_pilaris-bb806fb5.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Turdus_pilaris_EM1B9020_%2834450664312%29.jpg",
+            "license": null
+        },
+        "audio": "audio/turdus_pilaris.mp3",
+        "last_seen": "2026-12-22T23:05:50",
+        "week_count": 1,
+        "v2_confidence": 0.9668,
+        "badges": [
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            }
+        ],
+        "v3_confidence": 0.1298,
+        "perch_confidence": 0.1243,
+        "v3_agrees": false,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Turdus pilaris",
+        "order": "Passeriformes",
+        "family": "Turdidae",
+        "local": 30,
+        "residency": "migrant",
+        "dawn_frac": 0.0625,
+        "dawn_total": 16,
+        "v3_top_label": "Turdus atrogularis_Black-throated Thrush",
+        "v3_top_confidence": 0.2373,
+        "perch_top_label": "Cyanocitta stelleri_Steller's Jay",
+        "perch_top_confidence": 0.1656,
+        "photo": true
+    },
+    {
         "name": "Spur-winged Lapwing",
         "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
         "image": "img/vanellus_spinosus-549a8d95.webp",
@@ -9,7 +46,7 @@
         },
         "audio": "audio/vanellus_spinosus.mp3",
         "last_seen": "2026-12-22T22:57:35",
-        "week_count": 472,
+        "week_count": 371,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -136,7 +173,7 @@
         },
         "audio": "audio/motacilla_alba.mp3",
         "last_seen": "2026-12-22T16:28:40",
-        "week_count": 261,
+        "week_count": 203,
         "v2_confidence": 0.9981,
         "badges": [
             {
@@ -176,7 +213,7 @@
         },
         "audio": "audio/psittacula_krameri.mp3",
         "last_seen": "2026-12-22T16:26:04",
-        "week_count": 339,
+        "week_count": 287,
         "v2_confidence": 0.9908,
         "badges": [
             {
@@ -253,7 +290,7 @@
         },
         "audio": "audio/fringilla_coelebs.mp3",
         "last_seen": "2026-12-22T15:42:45",
-        "week_count": 13,
+        "week_count": 11,
         "v2_confidence": 0.9266,
         "badges": [
             {
@@ -293,7 +330,7 @@
         },
         "audio": "audio/phylloscopus_collybita.mp3",
         "last_seen": "2026-12-22T15:10:58",
-        "week_count": 214,
+        "week_count": 206,
         "v2_confidence": 0.9969,
         "badges": [
             {
@@ -539,7 +576,7 @@
         },
         "audio": "audio/tachybaptus_ruficollis.mp3",
         "last_seen": "2026-12-22T13:47:40",
-        "week_count": 6,
+        "week_count": 4,
         "v2_confidence": 0.9656,
         "badges": [
             {
@@ -631,7 +668,7 @@
         },
         "audio": "audio/ardea_cinerea.mp3",
         "last_seen": "2026-12-22T12:29:13",
-        "week_count": 15,
+        "week_count": 14,
         "v2_confidence": 0.9394,
         "badges": [
             {
@@ -793,7 +830,7 @@
         },
         "audio": "audio/falco_tinnunculus.mp3",
         "last_seen": "2026-12-22T07:35:58",
-        "week_count": 26,
+        "week_count": 17,
         "v2_confidence": 0.9987,
         "badges": [
             {
@@ -922,7 +959,7 @@
         },
         "audio": "audio/burhinus_oedicnemus.mp3",
         "last_seen": "2026-12-22T01:34:35",
-        "week_count": 28,
+        "week_count": 26,
         "v2_confidence": 0.9974,
         "badges": [
             {
@@ -1300,7 +1337,7 @@
         },
         "audio": "audio/tyto_alba.mp3",
         "last_seen": "2026-12-20T18:27:31",
-        "week_count": 14,
+        "week_count": 13,
         "v2_confidence": 0.9993,
         "badges": [
             {
@@ -1524,7 +1561,7 @@
         },
         "audio": "audio/otus_scops.mp3",
         "last_seen": "2026-12-20T14:17:19",
-        "week_count": 7,
+        "week_count": 3,
         "v2_confidence": 0.9954,
         "badges": [
             {
@@ -1703,7 +1740,7 @@
         },
         "audio": "audio/garrulus_glandarius.mp3",
         "last_seen": "2026-12-20T12:15:10",
-        "week_count": 12,
+        "week_count": 4,
         "v2_confidence": 0.9826,
         "badges": [
             {
@@ -1743,7 +1780,7 @@
         },
         "audio": "audio/phoenicurus_ochruros.mp3",
         "last_seen": "2026-12-20T06:04:43",
-        "week_count": 4,
+        "week_count": 2,
         "v2_confidence": 0.9952,
         "badges": [
             {
@@ -1788,7 +1825,7 @@
         },
         "audio": "audio/saxicola_rubicola.mp3",
         "last_seen": "2026-12-20T06:04:34",
-        "week_count": 5,
+        "week_count": 1,
         "v2_confidence": 0.8754,
         "badges": [
             {
@@ -2196,7 +2233,7 @@
         },
         "audio": "audio/athene_noctua.mp3",
         "last_seen": "2026-12-18T05:57:13",
-        "week_count": 3,
+        "week_count": 1,
         "v2_confidence": 0.9793,
         "badges": [
             {
@@ -2328,7 +2365,7 @@
         },
         "audio": "audio/pernis_ptilorhynchus.mp3",
         "last_seen": "2026-12-16T16:29:47",
-        "week_count": 1,
+        "week_count": 0,
         "v2_confidence": 0.837,
         "badges": [
             {
@@ -2375,7 +2412,7 @@
         },
         "audio": "audio/halcyon_smyrnensis.mp3",
         "last_seen": "2026-12-16T08:08:33",
-        "week_count": 3,
+        "week_count": 0,
         "v2_confidence": 0.9996,
         "badges": [
             {
@@ -3057,43 +3094,6 @@
         "v3_top_confidence": null,
         "perch_top_label": null,
         "perch_top_confidence": null,
-        "photo": true
-    },
-    {
-        "name": "Fieldfare",
-        "he_name": "\u05e7\u05d9\u05db\u05dc\u05d9 \u05d0\u05e4\u05d5\u05e8",
-        "image": "img/turdus_pilaris-bb806fb5.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Turdus_pilaris_EM1B9020_%2834450664312%29.jpg",
-            "license": null
-        },
-        "audio": "audio/turdus_pilaris.mp3",
-        "last_seen": "2026-12-09T22:33:15",
-        "week_count": 0,
-        "v2_confidence": 0.9668,
-        "badges": [
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            }
-        ],
-        "v3_confidence": 0.1298,
-        "perch_confidence": 0.1243,
-        "v3_agrees": false,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Turdus pilaris",
-        "order": "Passeriformes",
-        "family": "Turdidae",
-        "local": 30,
-        "residency": "migrant",
-        "dawn_frac": 0.0667,
-        "dawn_total": 15,
-        "v3_top_label": "Turdus atrogularis_Black-throated Thrush",
-        "v3_top_confidence": 0.2373,
-        "perch_top_label": "Cyanocitta stelleri_Steller's Jay",
-        "perch_top_confidence": 0.1656,
         "photo": true
     },
     {
