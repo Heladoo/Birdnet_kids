@@ -1,5 +1,85 @@
 [
     {
+        "name": "Eurasian Thick-knee",
+        "he_name": "\u05db\u05e8\u05d5\u05d5\u05df \u05de\u05e6\u05d5\u05d9",
+        "image": "img/burhinus_oedicnemus-53b7cc2f.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Burhinus_oedicnemus_insularum_Lanzarote_1.jpg",
+            "license": null
+        },
+        "audio": "audio/burhinus_oedicnemus.mp3",
+        "last_seen": "2026-12-26T00:39:09",
+        "week_count": 31,
+        "v2_confidence": 0.9974,
+        "badges": [
+            {
+                "i": "\ud83c\udfe0",
+                "en": "Resident",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
+            }
+        ],
+        "v3_confidence": 0.876,
+        "perch_confidence": 0.8837,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "Eurasian Stone-curlew",
+            "agrees": true
+        },
+        "sci": "Burhinus oedicnemus",
+        "order": "Charadriiformes",
+        "family": "Burhinidae",
+        "local": 3676,
+        "residency": "resident",
+        "dawn_frac": 0.1567,
+        "dawn_total": 1461,
+        "v3_top_label": "Burhinus oedicnemus_Eurasian Stone-curlew",
+        "v3_top_confidence": 0.876,
+        "perch_top_label": "Burhinus oedicnemus_Eurasian Stone-curlew",
+        "perch_top_confidence": 0.8837,
+        "photo": true
+    },
+    {
+        "name": "European Honey-buzzard",
+        "he_name": "\u05d0\u05d9\u05d9\u05ea \u05e6\u05e8\u05e2\u05d9\u05dd",
+        "image": "img/pernis_apivorus-486d485a.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Wespenbussard_European_honey_buzzard_Pernis_apivorus%2C_crop.jpg",
+            "license": null
+        },
+        "audio": "audio/pernis_apivorus.mp3",
+        "last_seen": "2026-12-26T00:38:20",
+        "week_count": 2,
+        "v2_confidence": 0.8221,
+        "badges": [
+            {
+                "i": "\ud83e\udd85",
+                "en": "Raptor",
+                "he": "\u05e2\u05d5\u05e3 \u05d3\u05d5\u05e8\u05e1"
+            }
+        ],
+        "v3_confidence": 0.6128,
+        "perch_confidence": 0.2601,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "European Honey Buzzard",
+            "agrees": true
+        },
+        "sci": "Pernis apivorus",
+        "order": "Accipitriformes",
+        "family": "Accipitridae",
+        "local": 644,
+        "residency": "",
+        "dawn_frac": 0,
+        "dawn_total": 3,
+        "v3_top_label": "Pernis apivorus_European Honey Buzzard",
+        "v3_top_confidence": 0.6128,
+        "perch_top_label": "Pernis apivorus_European Honey Buzzard",
+        "perch_top_confidence": 0.2601,
+        "photo": true
+    },
+    {
         "name": "Spur-winged Lapwing",
         "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
         "image": "img/vanellus_spinosus-549a8d95.webp",
@@ -8,8 +88,8 @@
             "license": null
         },
         "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-25T23:31:33",
-        "week_count": 366,
+        "last_seen": "2026-12-26T00:32:46",
+        "week_count": 371,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -37,7 +117,7 @@
         "local": 7624,
         "residency": "resident",
         "dawn_frac": 0.0918,
-        "dawn_total": 18791,
+        "dawn_total": 18796,
         "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "v3_top_confidence": 0.9488,
         "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
@@ -1368,46 +1448,6 @@
         "photo": true
     },
     {
-        "name": "Eurasian Thick-knee",
-        "he_name": "\u05db\u05e8\u05d5\u05d5\u05df \u05de\u05e6\u05d5\u05d9",
-        "image": "img/burhinus_oedicnemus-53b7cc2f.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Burhinus_oedicnemus_insularum_Lanzarote_1.jpg",
-            "license": null
-        },
-        "audio": "audio/burhinus_oedicnemus.mp3",
-        "last_seen": "2026-12-24T01:23:44",
-        "week_count": 30,
-        "v2_confidence": 0.9974,
-        "badges": [
-            {
-                "i": "\ud83c\udfe0",
-                "en": "Resident",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
-            }
-        ],
-        "v3_confidence": 0.876,
-        "perch_confidence": 0.8837,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Eurasian Stone-curlew",
-            "agrees": true
-        },
-        "sci": "Burhinus oedicnemus",
-        "order": "Charadriiformes",
-        "family": "Burhinidae",
-        "local": 3676,
-        "residency": "resident",
-        "dawn_frac": 0.1568,
-        "dawn_total": 1460,
-        "v3_top_label": "Burhinus oedicnemus_Eurasian Stone-curlew",
-        "v3_top_confidence": 0.876,
-        "perch_top_label": "Burhinus oedicnemus_Eurasian Stone-curlew",
-        "perch_top_confidence": 0.8837,
-        "photo": true
-    },
-    {
         "name": "Common Crane",
         "he_name": "\u05e2\u05d2\u05d5\u05e8 \u05d0\u05e4\u05d5\u05e8",
         "image": "img/grus_grus-27e792e1.webp",
@@ -2382,46 +2422,6 @@
         "v3_top_confidence": 0.5784,
         "perch_top_label": "Cyanocorax yncas_Inca Jay",
         "perch_top_confidence": 0.0717,
-        "photo": true
-    },
-    {
-        "name": "European Honey-buzzard",
-        "he_name": "\u05d0\u05d9\u05d9\u05ea \u05e6\u05e8\u05e2\u05d9\u05dd",
-        "image": "img/pernis_apivorus-486d485a.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Wespenbussard_European_honey_buzzard_Pernis_apivorus%2C_crop.jpg",
-            "license": null
-        },
-        "audio": "audio/pernis_apivorus.mp3",
-        "last_seen": "2026-12-21T07:08:58",
-        "week_count": 1,
-        "v2_confidence": 0.8221,
-        "badges": [
-            {
-                "i": "\ud83e\udd85",
-                "en": "Raptor",
-                "he": "\u05e2\u05d5\u05e3 \u05d3\u05d5\u05e8\u05e1"
-            }
-        ],
-        "v3_confidence": 0.6128,
-        "perch_confidence": 0.2601,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "European Honey Buzzard",
-            "agrees": true
-        },
-        "sci": "Pernis apivorus",
-        "order": "Accipitriformes",
-        "family": "Accipitridae",
-        "local": 644,
-        "residency": "",
-        "dawn_frac": 0,
-        "dawn_total": 2,
-        "v3_top_label": "Pernis apivorus_European Honey Buzzard",
-        "v3_top_confidence": 0.6128,
-        "perch_top_label": "Pernis apivorus_European Honey Buzzard",
-        "perch_top_confidence": 0.2601,
         "photo": true
     },
     {
