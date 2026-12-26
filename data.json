@@ -8,8 +8,8 @@
             "license": null
         },
         "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-26T12:53:53",
-        "week_count": 420,
+        "last_seen": "2026-12-26T13:58:40",
+        "week_count": 424,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -37,7 +37,7 @@
         "local": 7624,
         "residency": "resident",
         "dawn_frac": 0.0921,
-        "dawn_total": 18845,
+        "dawn_total": 18849,
         "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "v3_top_confidence": 0.9488,
         "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
@@ -45,16 +45,143 @@
         "photo": true
     },
     {
+        "name": "White-throated Kingfisher",
+        "he_name": "\u05e9\u05dc\u05d3\u05d2 \u05dc\u05d1\u05df-\u05d7\u05d6\u05d4",
+        "image": "img/halcyon_smyrnensis-a7984500.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:White-throated_kingfisher_%28Halcyon_smyrnensis%29_Galle.jpg",
+            "license": null
+        },
+        "audio": "audio/halcyon_smyrnensis.mp3",
+        "last_seen": "2026-12-26T13:45:04",
+        "week_count": 3,
+        "v2_confidence": 0.9996,
+        "badges": [
+            {
+                "i": "\ud83c\udfe0",
+                "en": "Resident",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
+            }
+        ],
+        "v3_confidence": 0.9623,
+        "perch_confidence": 0.2317,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "White-throated Kingfisher",
+            "agrees": true
+        },
+        "sci": "Halcyon smyrnensis",
+        "order": "Coraciiformes",
+        "family": "Alcedinidae",
+        "local": 4424,
+        "residency": "resident",
+        "dawn_frac": 0.3513,
+        "dawn_total": 1725,
+        "v3_top_label": "Halcyon smyrnensis_White-throated Kingfisher",
+        "v3_top_confidence": 0.9623,
+        "perch_top_label": "Halcyon smyrnensis_White-throated Kingfisher",
+        "perch_top_confidence": 0.2317,
+        "photo": true
+    },
+    {
+        "name": "White Wagtail",
+        "he_name": "\u05e0\u05d7\u05dc\u05d9\u05d0\u05dc\u05d9 \u05dc\u05d1\u05df",
+        "image": "img/motacilla_alba-48fa0224.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:20180415_015_Winterswijk_Witte_kwikstaart_%2840785272624%29.jpg",
+            "license": null
+        },
+        "audio": "audio/motacilla_alba.mp3",
+        "last_seen": "2026-12-26T13:40:17",
+        "week_count": 304,
+        "v2_confidence": 0.9981,
+        "badges": [
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            }
+        ],
+        "v3_confidence": 0.9372,
+        "perch_confidence": 0.4765,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "White Wagtail",
+            "agrees": true
+        },
+        "sci": "Motacilla alba",
+        "order": "Passeriformes",
+        "family": "Motacillidae",
+        "local": 6392,
+        "residency": "migrant",
+        "dawn_frac": 0.0595,
+        "dawn_total": 4334,
+        "v3_top_label": "Motacilla alba_White Wagtail",
+        "v3_top_confidence": 0.9372,
+        "perch_top_label": "Motacilla alba_White Wagtail",
+        "perch_top_confidence": 0.4765,
+        "photo": true
+    },
+    {
+        "name": "Little Crake",
+        "he_name": "\u05d1\u05e8\u05d5\u05d3\u05d9\u05ea \u05e7\u05d8\u05e0\u05d4",
+        "image": "img/zapornia_parva-73e738a3.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Porzana_parva_%2850%29.jpg",
+            "license": "CC BY 2.0"
+        },
+        "audio": "audio/zapornia_parva.mp3",
+        "last_seen": "2026-12-26T13:35:32",
+        "week_count": 1,
+        "v2_confidence": 0.9911,
+        "badges": [
+            {
+                "i": "\u2753",
+                "en": "Low confidence",
+                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
+            },
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            },
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
+        "v3_confidence": 0.0006,
+        "perch_confidence": 0,
+        "v3_agrees": false,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Zapornia parva",
+        "order": "Gruiformes",
+        "family": "Rallidae",
+        "local": 66,
+        "residency": "migrant",
+        "dawn_frac": 0,
+        "dawn_total": 8,
+        "v3_top_label": "Prosthemadera novaeseelandiae_Tui",
+        "v3_top_confidence": 0.2696,
+        "perch_top_label": "Agelaius phoeniceus_Red-winged Blackbird",
+        "perch_top_confidence": 0.1165,
+        "photo": true
+    },
+    {
         "name": "Rose-ringed Parakeet",
         "he_name": "\u05d3\u05e8\u05e8\u05d4 \u05de\u05e6\u05d5\u05d9\u05d4",
-        "image": "img/psittacula_krameri-48aabae1.webp",
+        "image": "img/psittacula_krameri-f89215b9.webp",
         "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:African_Rose-ringed_Parakeet%2C_Tendaba%2C_Gambia_1.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File:Rose-ringed_parakeet_%28Psittacula_krameri_borealis%29_male_Jaipur_2.jpg",
             "license": null
         },
         "audio": "audio/psittacula_krameri.mp3",
-        "last_seen": "2026-12-26T12:53:08",
-        "week_count": 441,
+        "last_seen": "2026-12-26T13:31:40",
+        "week_count": 454,
         "v2_confidence": 0.9908,
         "badges": [
             {
@@ -77,7 +204,7 @@
         "local": 5606,
         "residency": "resident",
         "dawn_frac": 0.0192,
-        "dawn_total": 9619,
+        "dawn_total": 9632,
         "v3_top_label": "Psittacula krameri_Rose-ringed Parakeet",
         "v3_top_confidence": 0.9194,
         "perch_top_label": "Psittacula krameri_Rose-ringed Parakeet",
@@ -85,51 +212,51 @@
         "photo": true
     },
     {
-        "name": "White Wagtail",
-        "he_name": "\u05e0\u05d7\u05dc\u05d9\u05d0\u05dc\u05d9 \u05dc\u05d1\u05df",
-        "image": "img/motacilla_alba-48fa0224.webp",
+        "name": "Common Myna",
+        "he_name": "\u05de\u05d9\u05d9\u05e0\u05d4 \u05de\u05e6\u05d5\u05d9\u05d4",
+        "image": "img/acridotheres_tristis-deee2d0e.webp",
         "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:20180415_015_Winterswijk_Witte_kwikstaart_%2840785272624%29.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File:Acridotheres_tristis00.jpg",
             "license": null
         },
-        "audio": "audio/motacilla_alba.mp3",
-        "last_seen": "2026-12-26T12:51:55",
-        "week_count": 300,
-        "v2_confidence": 0.9981,
+        "audio": "audio/acridotheres_tristis.mp3",
+        "last_seen": "2026-12-26T13:27:38",
+        "week_count": 44,
+        "v2_confidence": 0.9867,
         "badges": [
             {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+                "i": "\ud83c\udfe0",
+                "en": "Resident",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
             }
         ],
-        "v3_confidence": 0.9372,
-        "perch_confidence": 0.4765,
+        "v3_confidence": 0.9523,
+        "perch_confidence": 0.4667,
         "v3_agrees": true,
         "perch_agrees": true,
         "second_opinion": {
-            "com": "White Wagtail",
+            "com": "Common Myna",
             "agrees": true
         },
-        "sci": "Motacilla alba",
+        "sci": "Acridotheres tristis",
         "order": "Passeriformes",
-        "family": "Motacillidae",
-        "local": 6392,
-        "residency": "migrant",
-        "dawn_frac": 0.0596,
-        "dawn_total": 4330,
-        "v3_top_label": "Motacilla alba_White Wagtail",
-        "v3_top_confidence": 0.9372,
-        "perch_top_label": "Motacilla alba_White Wagtail",
-        "perch_top_confidence": 0.4765,
+        "family": "Sturnidae",
+        "local": 6513,
+        "residency": "resident",
+        "dawn_frac": 0.0818,
+        "dawn_total": 1748,
+        "v3_top_label": "Acridotheres tristis_Common Myna",
+        "v3_top_confidence": 0.9523,
+        "perch_top_label": "Acridotheres tristis_Common Myna",
+        "perch_top_confidence": 0.4667,
         "photo": true
     },
     {
         "name": "Common Chiffchaff",
         "he_name": "\u05e2\u05dc\u05d5\u05d5\u05d9\u05ea \u05d7\u05d5\u05e8\u05e3",
-        "image": "img/phylloscopus_collybita-912a179a.webp",
+        "image": "img/phylloscopus_collybita-66d020cf.webp",
         "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Common_Chiffchaff_2025_04_04_01.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File:Common_Chiffchaff_in_Baruipur_December_2023_by_Tisha_Mukherjee_01.jpg",
             "license": null
         },
         "audio": "audio/phylloscopus_collybita.mp3",
@@ -207,46 +334,6 @@
         "v3_top_confidence": 0.3484,
         "perch_top_label": "Tringa nebularia_Common Greenshank",
         "perch_top_confidence": 0.2477,
-        "photo": true
-    },
-    {
-        "name": "Common Myna",
-        "he_name": "\u05de\u05d9\u05d9\u05e0\u05d4 \u05de\u05e6\u05d5\u05d9\u05d4",
-        "image": "img/acridotheres_tristis-deee2d0e.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Acridotheres_tristis00.jpg",
-            "license": null
-        },
-        "audio": "audio/acridotheres_tristis.mp3",
-        "last_seen": "2026-12-26T11:26:53",
-        "week_count": 43,
-        "v2_confidence": 0.9867,
-        "badges": [
-            {
-                "i": "\ud83c\udfe0",
-                "en": "Resident",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
-            }
-        ],
-        "v3_confidence": 0.9523,
-        "perch_confidence": 0.4667,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Common Myna",
-            "agrees": true
-        },
-        "sci": "Acridotheres tristis",
-        "order": "Passeriformes",
-        "family": "Sturnidae",
-        "local": 6513,
-        "residency": "resident",
-        "dawn_frac": 0.0819,
-        "dawn_total": 1747,
-        "v3_top_label": "Acridotheres tristis_Common Myna",
-        "v3_top_confidence": 0.9523,
-        "perch_top_label": "Acridotheres tristis_Common Myna",
-        "perch_top_confidence": 0.4667,
         "photo": true
     },
     {
@@ -574,10 +661,10 @@
     {
         "name": "Common Goldeneye",
         "he_name": "\u05e2\u05d1\u05e8\u05d0\u05e9 \u05d9\u05e8\u05d5\u05e7",
-        "image": "img/bucephala_clangula-d0ecb952.webp",
+        "image": "img/bucephala_clangula-5fa96868.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Common_Goldeneye_%28Bucephala_clangula%29.jpg",
-            "license": "CC BY 2.0"
+            "license": null
         },
         "audio": "audio/bucephala_clangula.mp3",
         "last_seen": "2026-12-26T03:21:55",
@@ -1250,46 +1337,6 @@
         "v3_top_confidence": 0.4616,
         "perch_top_label": "Anas crecca_Eurasian Teal",
         "perch_top_confidence": 0.709,
-        "photo": true
-    },
-    {
-        "name": "White-throated Kingfisher",
-        "he_name": "\u05e9\u05dc\u05d3\u05d2 \u05dc\u05d1\u05df-\u05d7\u05d6\u05d4",
-        "image": "img/halcyon_smyrnensis-a7984500.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:White-throated_kingfisher_%28Halcyon_smyrnensis%29_Galle.jpg",
-            "license": null
-        },
-        "audio": "audio/halcyon_smyrnensis.mp3",
-        "last_seen": "2026-12-24T17:22:55",
-        "week_count": 2,
-        "v2_confidence": 0.9996,
-        "badges": [
-            {
-                "i": "\ud83c\udfe0",
-                "en": "Resident",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
-            }
-        ],
-        "v3_confidence": 0.9623,
-        "perch_confidence": 0.2317,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "White-throated Kingfisher",
-            "agrees": true
-        },
-        "sci": "Halcyon smyrnensis",
-        "order": "Coraciiformes",
-        "family": "Alcedinidae",
-        "local": 4424,
-        "residency": "resident",
-        "dawn_frac": 0.3515,
-        "dawn_total": 1724,
-        "v3_top_label": "Halcyon smyrnensis_White-throated Kingfisher",
-        "v3_top_confidence": 0.9623,
-        "perch_top_label": "Halcyon smyrnensis_White-throated Kingfisher",
-        "perch_top_confidence": 0.2317,
         "photo": true
     },
     {
@@ -2149,7 +2196,7 @@
     },
     {
         "name": "Barbary Partridge",
-        "he_name": null,
+        "he_name": "\u05d7\u05d5\u05d2\u05dc\u05d4 \u05d1\u05e8\u05d1\u05e8\u05d9\u05ea",
         "image": "img/alectoris_barbara-ff6ebb39.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Alectoris_barbara_Tenerife.jpg",
@@ -2226,7 +2273,7 @@
     },
     {
         "name": "Mallard",
-        "he_name": null,
+        "he_name": "\u05d1\u05e8\u05db\u05d9\u05d4",
         "image": "img/anas_platyrhynchos-b77b163c.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female_quadrat.jpg",
@@ -3469,7 +3516,7 @@
     },
     {
         "name": "Egyptian Goose",
-        "he_name": null,
+        "he_name": "\u05d9\u05d0\u05d5\u05e8\u05d9\u05ea \u05de\u05e6\u05e8\u05d9\u05ea",
         "image": "img/alopochen_aegyptiaca-b97f795f.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Egyptian_goose_%28Alopochen_aegyptiaca%29_London.jpg",
@@ -3582,53 +3629,6 @@
         "v3_top_confidence": 0.6096,
         "perch_top_label": "Coloeus monedula_Western Jackdaw",
         "perch_top_confidence": 0.163,
-        "photo": true
-    },
-    {
-        "name": "Little Crake",
-        "he_name": "\u05d1\u05e8\u05d5\u05d3\u05d9\u05ea \u05e7\u05d8\u05e0\u05d4",
-        "image": "img/zapornia_parva-73e738a3.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Porzana_parva_%2850%29.jpg",
-            "license": "CC BY 2.0"
-        },
-        "audio": "audio/zapornia_parva.mp3",
-        "last_seen": "2026-12-07T20:10:43",
-        "week_count": 0,
-        "v2_confidence": 0.9911,
-        "badges": [
-            {
-                "i": "\u2753",
-                "en": "Low confidence",
-                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
-            },
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            },
-            {
-                "i": "\ud83c\udf0a",
-                "en": "Waterbird",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
-            }
-        ],
-        "v3_confidence": 0.0006,
-        "perch_confidence": 0,
-        "v3_agrees": false,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Zapornia parva",
-        "order": "Gruiformes",
-        "family": "Rallidae",
-        "local": 66,
-        "residency": "migrant",
-        "dawn_frac": 0,
-        "dawn_total": 7,
-        "v3_top_label": "Prosthemadera novaeseelandiae_Tui",
-        "v3_top_confidence": 0.2696,
-        "perch_top_label": "Agelaius phoeniceus_Red-winged Blackbird",
-        "perch_top_confidence": 0.1165,
         "photo": true
     },
     {
@@ -4812,7 +4812,7 @@
     },
     {
         "name": "Eastern Olivaceous Warbler",
-        "he_name": null,
+        "he_name": "\u05e9\u05d9\u05d7\u05e0\u05d9\u05ea \u05e7\u05d8\u05e0\u05d4",
         "image": "img/iduna_pallida-3f415d70.webp",
         "credit": {
             "url": "https://commons.wikimedia.org/wiki/File:Eastern_olivaceous_warbler_%28Iduna_pallida%29_by_Lior_Kislev.jpg",
