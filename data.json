@@ -8,8 +8,8 @@
             "license": null
         },
         "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-30T17:56:31",
-        "week_count": 429,
+        "last_seen": "2026-12-30T18:51:13",
+        "week_count": 441,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -36,12 +36,91 @@
         "family": "Charadriidae",
         "local": 7624,
         "residency": "resident",
-        "dawn_frac": 0.0913,
-        "dawn_total": 19108,
+        "dawn_frac": 0.0912,
+        "dawn_total": 19120,
         "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "v3_top_confidence": 0.9488,
         "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "perch_top_confidence": 0.3531,
+        "photo": true
+    },
+    {
+        "name": "Common Snipe",
+        "he_name": "\u05d7\u05e8\u05d8\u05d5\u05de\u05d9\u05ea \u05d1\u05d9\u05e6\u05d5\u05ea",
+        "image": "img/gallinago_gallinago-77d049b4.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Common_snipe_%28Gallinago_gallinago%29_2022.jpg",
+            "license": null
+        },
+        "audio": "audio/gallinago_gallinago.mp3",
+        "last_seen": "2026-12-30T18:36:03",
+        "week_count": 1,
+        "v2_confidence": 0.7993,
+        "badges": [
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            },
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
+        "v3_confidence": 0.6968,
+        "perch_confidence": 0,
+        "v3_agrees": true,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Gallinago gallinago",
+        "order": "Charadriiformes",
+        "family": "Scolopacidae",
+        "local": 1562,
+        "residency": "migrant",
+        "dawn_frac": 0,
+        "dawn_total": 3,
+        "v3_top_label": "Gallinago gallinago_Common Snipe",
+        "v3_top_confidence": 0.6968,
+        "perch_top_label": "Gryllus bimaculatus_Gryllus bimaculatus",
+        "perch_top_confidence": 0.1022,
+        "photo": true
+    },
+    {
+        "name": "Fieldfare",
+        "he_name": "\u05e7\u05d9\u05db\u05dc\u05d9 \u05d0\u05e4\u05d5\u05e8",
+        "image": "img/turdus_pilaris-bb806fb5.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Turdus_pilaris_EM1B9020_%2834450664312%29.jpg",
+            "license": null
+        },
+        "audio": "audio/turdus_pilaris.mp3",
+        "last_seen": "2026-12-30T18:25:57",
+        "week_count": 1,
+        "v2_confidence": 0.9668,
+        "badges": [
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            }
+        ],
+        "v3_confidence": 0.1298,
+        "perch_confidence": 0.1243,
+        "v3_agrees": false,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Turdus pilaris",
+        "order": "Passeriformes",
+        "family": "Turdidae",
+        "local": 30,
+        "residency": "migrant",
+        "dawn_frac": 0.0556,
+        "dawn_total": 18,
+        "v3_top_label": "Turdus atrogularis_Black-throated Thrush",
+        "v3_top_confidence": 0.2373,
+        "perch_top_label": "Cyanocitta stelleri_Steller's Jay",
+        "perch_top_confidence": 0.1656,
         "photo": true
     },
     {
@@ -2499,43 +2578,6 @@
         "photo": true
     },
     {
-        "name": "Fieldfare",
-        "he_name": "\u05e7\u05d9\u05db\u05dc\u05d9 \u05d0\u05e4\u05d5\u05e8",
-        "image": "img/turdus_pilaris-bb806fb5.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Turdus_pilaris_EM1B9020_%2834450664312%29.jpg",
-            "license": null
-        },
-        "audio": "audio/turdus_pilaris.mp3",
-        "last_seen": "2026-12-23T08:36:51",
-        "week_count": 0,
-        "v2_confidence": 0.9668,
-        "badges": [
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            }
-        ],
-        "v3_confidence": 0.1298,
-        "perch_confidence": 0.1243,
-        "v3_agrees": false,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Turdus pilaris",
-        "order": "Passeriformes",
-        "family": "Turdidae",
-        "local": 30,
-        "residency": "migrant",
-        "dawn_frac": 0.0588,
-        "dawn_total": 17,
-        "v3_top_label": "Turdus atrogularis_Black-throated Thrush",
-        "v3_top_confidence": 0.2373,
-        "perch_top_label": "Cyanocitta stelleri_Steller's Jay",
-        "perch_top_confidence": 0.1656,
-        "photo": true
-    },
-    {
         "name": "Common Bulbul",
         "he_name": "\u05d1\u05d5\u05dc\u05d1\u05d5\u05dc \u05d0\u05e4\u05e8\u05d9\u05e7\u05d0\u05d9",
         "image": "img/pycnonotus_barbatus-03d29a39.webp",
@@ -2644,48 +2686,6 @@
         "v3_top_confidence": null,
         "perch_top_label": null,
         "perch_top_confidence": null,
-        "photo": true
-    },
-    {
-        "name": "Common Snipe",
-        "he_name": "\u05d7\u05e8\u05d8\u05d5\u05de\u05d9\u05ea \u05d1\u05d9\u05e6\u05d5\u05ea",
-        "image": "img/gallinago_gallinago-77d049b4.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Common_snipe_%28Gallinago_gallinago%29_2022.jpg",
-            "license": null
-        },
-        "audio": "audio/gallinago_gallinago.mp3",
-        "last_seen": "2026-12-22T18:44:42",
-        "week_count": 0,
-        "v2_confidence": 0.7993,
-        "badges": [
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            },
-            {
-                "i": "\ud83c\udf0a",
-                "en": "Waterbird",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
-            }
-        ],
-        "v3_confidence": 0.6968,
-        "perch_confidence": 0,
-        "v3_agrees": true,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Gallinago gallinago",
-        "order": "Charadriiformes",
-        "family": "Scolopacidae",
-        "local": 1562,
-        "residency": "migrant",
-        "dawn_frac": 0,
-        "dawn_total": 2,
-        "v3_top_label": "Gallinago gallinago_Common Snipe",
-        "v3_top_confidence": 0.6968,
-        "perch_top_label": "Gryllus bimaculatus_Gryllus bimaculatus",
-        "perch_top_confidence": 0.1022,
         "photo": true
     },
     {
