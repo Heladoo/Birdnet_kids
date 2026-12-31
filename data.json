@@ -8,8 +8,8 @@
             "license": null
         },
         "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-31T22:40:11",
-        "week_count": 455,
+        "last_seen": "2026-12-31T23:21:44",
+        "week_count": 400,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -37,11 +37,51 @@
         "local": 7624,
         "residency": "resident",
         "dawn_frac": 0.0909,
-        "dawn_total": 19190,
+        "dawn_total": 19191,
         "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "v3_top_confidence": 0.9488,
         "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "perch_top_confidence": 0.3531,
+        "photo": true
+    },
+    {
+        "name": "Eurasian Collared-Dove",
+        "he_name": "\u05ea\u05d5\u05e8 \u05e6\u05d5\u05d5\u05d0\u05e8\u05d5\u05df",
+        "image": "img/streptopelia_decaocto-8d84a9db.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:2022-04-06_Streptopelia_decaocto%2C_Plovdiv%2C_Bulgaria_1.jpg",
+            "license": "CC BY 4.0"
+        },
+        "audio": "audio/streptopelia_decaocto.mp3",
+        "last_seen": "2026-12-31T23:15:32",
+        "week_count": 14,
+        "v2_confidence": 0.9982,
+        "badges": [
+            {
+                "i": "\ud83c\udfe0",
+                "en": "Resident",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
+            }
+        ],
+        "v3_confidence": 0.96,
+        "perch_confidence": 0.8294,
+        "v3_agrees": true,
+        "perch_agrees": true,
+        "second_opinion": {
+            "com": "Eurasian Collared Dove",
+            "agrees": true
+        },
+        "sci": "Streptopelia decaocto",
+        "order": "Columbiformes",
+        "family": "Columbidae",
+        "local": 9899,
+        "residency": "resident",
+        "dawn_frac": 0.0502,
+        "dawn_total": 2309,
+        "v3_top_label": "Streptopelia decaocto_Eurasian Collared Dove",
+        "v3_top_confidence": 0.96,
+        "perch_top_label": "Streptopelia decaocto_Eurasian Collared Dove",
+        "perch_top_confidence": 0.8294,
         "photo": true
     },
     {
@@ -262,7 +302,7 @@
         },
         "audio": "audio/himantopus_himantopus.mp3",
         "last_seen": "2026-12-31T20:01:45",
-        "week_count": 3,
+        "week_count": 2,
         "v2_confidence": 0.9614,
         "badges": [
             {
@@ -304,7 +344,7 @@
         },
         "audio": "audio/motacilla_alba.mp3",
         "last_seen": "2026-12-31T16:49:30",
-        "week_count": 299,
+        "week_count": 249,
         "v2_confidence": 0.9981,
         "badges": [
             {
@@ -344,7 +384,7 @@
         },
         "audio": "audio/phylloscopus_collybita.mp3",
         "last_seen": "2026-12-31T16:38:58",
-        "week_count": 118,
+        "week_count": 116,
         "v2_confidence": 0.9969,
         "badges": [
             {
@@ -384,7 +424,7 @@
         },
         "audio": "audio/psittacula_krameri.mp3",
         "last_seen": "2026-12-31T16:22:11",
-        "week_count": 413,
+        "week_count": 380,
         "v2_confidence": 0.9908,
         "badges": [
             {
@@ -424,7 +464,7 @@
         },
         "audio": "audio/phoenicurus_ochruros.mp3",
         "last_seen": "2026-12-31T15:58:04",
-        "week_count": 22,
+        "week_count": 21,
         "v2_confidence": 0.9952,
         "badges": [
             {
@@ -464,7 +504,7 @@
         },
         "audio": "audio/cinnyris_osea.mp3",
         "last_seen": "2026-12-31T15:35:25",
-        "week_count": 43,
+        "week_count": 29,
         "v2_confidence": 0.9799,
         "badges": [
             {
@@ -588,7 +628,7 @@
         },
         "audio": "audio/panurus_biarmicus.mp3",
         "last_seen": "2026-12-31T15:07:40",
-        "week_count": 6,
+        "week_count": 4,
         "v2_confidence": 0.9665,
         "badges": [
             {
@@ -704,7 +744,7 @@
         },
         "audio": "audio/galerida_cristata.mp3",
         "last_seen": "2026-12-31T13:59:25",
-        "week_count": 13,
+        "week_count": 7,
         "v2_confidence": 0.9829,
         "badges": [
             {
@@ -1203,7 +1243,7 @@
         },
         "audio": "audio/acridotheres_tristis.mp3",
         "last_seen": "2026-12-30T16:34:22",
-        "week_count": 15,
+        "week_count": 8,
         "v2_confidence": 0.9867,
         "badges": [
             {
@@ -1415,7 +1455,7 @@
         },
         "audio": "audio/fringilla_coelebs.mp3",
         "last_seen": "2026-12-30T14:13:22",
-        "week_count": 5,
+        "week_count": 1,
         "v2_confidence": 0.9266,
         "badges": [
             {
@@ -1627,7 +1667,7 @@
         },
         "audio": "audio/corvus_monedula.mp3",
         "last_seen": "2026-12-30T07:20:50",
-        "week_count": 5,
+        "week_count": 4,
         "v2_confidence": 0.99,
         "badges": [
             {
@@ -1667,7 +1707,7 @@
         },
         "audio": "audio/anser_albifrons.mp3",
         "last_seen": "2026-12-30T00:55:01",
-        "week_count": 4,
+        "week_count": 3,
         "v2_confidence": 0.9039,
         "badges": [
             {
@@ -1875,7 +1915,7 @@
         },
         "audio": "audio/carduelis_carduelis.mp3",
         "last_seen": "2026-12-29T11:57:53",
-        "week_count": 2,
+        "week_count": 1,
         "v2_confidence": 0.9882,
         "badges": [
             {
@@ -2025,46 +2065,6 @@
         "photo": true
     },
     {
-        "name": "Eurasian Collared-Dove",
-        "he_name": "\u05ea\u05d5\u05e8 \u05e6\u05d5\u05d5\u05d0\u05e8\u05d5\u05df",
-        "image": "img/streptopelia_decaocto-8d84a9db.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:2022-04-06_Streptopelia_decaocto%2C_Plovdiv%2C_Bulgaria_1.jpg",
-            "license": "CC BY 4.0"
-        },
-        "audio": "audio/streptopelia_decaocto.mp3",
-        "last_seen": "2026-12-27T06:44:01",
-        "week_count": 13,
-        "v2_confidence": 0.9982,
-        "badges": [
-            {
-                "i": "\ud83c\udfe0",
-                "en": "Resident",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05d9\u05e6\u05d9\u05d1\u05d4"
-            }
-        ],
-        "v3_confidence": 0.96,
-        "perch_confidence": 0.8294,
-        "v3_agrees": true,
-        "perch_agrees": true,
-        "second_opinion": {
-            "com": "Eurasian Collared Dove",
-            "agrees": true
-        },
-        "sci": "Streptopelia decaocto",
-        "order": "Columbiformes",
-        "family": "Columbidae",
-        "local": 9899,
-        "residency": "resident",
-        "dawn_frac": 0.0503,
-        "dawn_total": 2308,
-        "v3_top_label": "Streptopelia decaocto_Eurasian Collared Dove",
-        "v3_top_confidence": 0.96,
-        "perch_top_label": "Streptopelia decaocto_Eurasian Collared Dove",
-        "perch_top_confidence": 0.8294,
-        "photo": true
-    },
-    {
         "name": "Merlin",
         "he_name": "\u05d1\u05d6 \u05d2\u05de\u05d3\u05d9",
         "image": "img/falco_columbarius-b0f1a6f7.webp",
@@ -2074,7 +2074,7 @@
         },
         "audio": "audio/falco_columbarius.mp3",
         "last_seen": "2026-12-27T05:59:24",
-        "week_count": 2,
+        "week_count": 1,
         "v2_confidence": 0.9866,
         "badges": [
             {
@@ -2375,7 +2375,7 @@
         },
         "audio": "audio/athene_noctua.mp3",
         "last_seen": "2026-12-25T07:48:13",
-        "week_count": 2,
+        "week_count": 0,
         "v2_confidence": 0.9793,
         "badges": [
             {
@@ -2425,7 +2425,7 @@
         },
         "audio": "audio/serinus_serinus.mp3",
         "last_seen": "2026-12-25T06:42:34",
-        "week_count": 1,
+        "week_count": 0,
         "v2_confidence": 0.9298,
         "badges": [],
         "v3_confidence": 0.7995,
