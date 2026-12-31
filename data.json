@@ -1,5 +1,47 @@
 [
     {
+        "name": "Peregrine Falcon",
+        "he_name": "\u05d1\u05d6 \u05e0\u05d5\u05d3\u05d3",
+        "image": "img/falco_peregrinus-0ea3b191.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg",
+            "license": "CC BY-SA 3.0"
+        },
+        "audio": "audio/falco_peregrinus.mp3",
+        "last_seen": "2026-12-31T01:44:50",
+        "week_count": 1,
+        "v2_confidence": 0.8118,
+        "badges": [
+            {
+                "i": "\u2753",
+                "en": "Low confidence",
+                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
+            },
+            {
+                "i": "\ud83e\udd85",
+                "en": "Raptor",
+                "he": "\u05e2\u05d5\u05e3 \u05d3\u05d5\u05e8\u05e1"
+            }
+        ],
+        "v3_confidence": 0.0362,
+        "perch_confidence": 0.0176,
+        "v3_agrees": false,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Falco peregrinus",
+        "order": "Falconiformes",
+        "family": "Falconidae",
+        "local": 902,
+        "residency": "",
+        "dawn_frac": 0,
+        "dawn_total": 14,
+        "v3_top_label": "Gryllus campestris_Field Cricket",
+        "v3_top_confidence": 0.5784,
+        "perch_top_label": "Cyanocorax yncas_Inca Jay",
+        "perch_top_confidence": 0.0717,
+        "photo": true
+    },
+    {
         "name": "Spur-winged Lapwing",
         "he_name": "\u05e1\u05d9\u05e7\u05e1\u05e7",
         "image": "img/vanellus_spinosus-549a8d95.webp",
@@ -8,8 +50,8 @@
             "license": null
         },
         "audio": "audio/vanellus_spinosus.mp3",
-        "last_seen": "2026-12-31T00:42:16",
-        "week_count": 401,
+        "last_seen": "2026-12-31T01:28:56",
+        "week_count": 402,
         "v2_confidence": 0.9997,
         "badges": [
             {
@@ -37,7 +79,7 @@
         "local": 7624,
         "residency": "resident",
         "dawn_frac": 0.0911,
-        "dawn_total": 19136,
+        "dawn_total": 19137,
         "v3_top_label": "Vanellus spinosus_Spur-winged Lapwing",
         "v3_top_confidence": 0.9488,
         "perch_top_label": "Vanellus spinosus_Spur-winged Lapwing",
@@ -2841,48 +2883,6 @@
         "v3_top_confidence": 0.9422,
         "perch_top_label": "Nycticorax nycticorax_Black-crowned Night Heron",
         "perch_top_confidence": 0.8882,
-        "photo": true
-    },
-    {
-        "name": "Peregrine Falcon",
-        "he_name": "\u05d1\u05d6 \u05e0\u05d5\u05d3\u05d3",
-        "image": "img/falco_peregrinus-0ea3b191.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg",
-            "license": "CC BY-SA 3.0"
-        },
-        "audio": "audio/falco_peregrinus.mp3",
-        "last_seen": "2026-12-21T08:21:02",
-        "week_count": 0,
-        "v2_confidence": 0.8118,
-        "badges": [
-            {
-                "i": "\u2753",
-                "en": "Low confidence",
-                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
-            },
-            {
-                "i": "\ud83e\udd85",
-                "en": "Raptor",
-                "he": "\u05e2\u05d5\u05e3 \u05d3\u05d5\u05e8\u05e1"
-            }
-        ],
-        "v3_confidence": 0.0362,
-        "perch_confidence": 0.0176,
-        "v3_agrees": false,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Falco peregrinus",
-        "order": "Falconiformes",
-        "family": "Falconidae",
-        "local": 902,
-        "residency": "",
-        "dawn_frac": 0,
-        "dawn_total": 13,
-        "v3_top_label": "Gryllus campestris_Field Cricket",
-        "v3_top_confidence": 0.5784,
-        "perch_top_label": "Cyanocorax yncas_Inca Jay",
-        "perch_top_confidence": 0.0717,
         "photo": true
     },
     {
