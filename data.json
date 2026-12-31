@@ -1,5 +1,52 @@
 [
     {
+        "name": "Graylag Goose",
+        "he_name": "\u05d0\u05d5\u05d5\u05d6 \u05d0\u05e4\u05d5\u05e8",
+        "image": "img/anser_anser-22bb8805.webp",
+        "credit": {
+            "url": "https://commons.wikimedia.org/wiki/File:Greylag_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg",
+            "license": "CC BY-SA 3.0"
+        },
+        "audio": "audio/anser_anser.mp3",
+        "last_seen": "2026-12-31T02:21:41",
+        "week_count": 1,
+        "v2_confidence": 0.8895,
+        "badges": [
+            {
+                "i": "\u2753",
+                "en": "Low confidence",
+                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
+            },
+            {
+                "i": "\u2708\ufe0f",
+                "en": "Migrant",
+                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
+            },
+            {
+                "i": "\ud83c\udf0a",
+                "en": "Waterbird",
+                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
+            }
+        ],
+        "v3_confidence": 0.004,
+        "perch_confidence": 0.0395,
+        "v3_agrees": false,
+        "perch_agrees": false,
+        "second_opinion": null,
+        "sci": "Anser anser",
+        "order": "Anseriformes",
+        "family": "Anatidae",
+        "local": 13,
+        "residency": "migrant",
+        "dawn_frac": 0.0625,
+        "dawn_total": 16,
+        "v3_top_label": "Tachymarptis melba_Alpine Swift",
+        "v3_top_confidence": 0.078,
+        "perch_top_label": "Phasianus colchicus_Common Pheasant",
+        "perch_top_confidence": 0.3889,
+        "photo": true
+    },
+    {
         "name": "Peregrine Falcon",
         "he_name": "\u05d1\u05d6 \u05e0\u05d5\u05d3\u05d3",
         "image": "img/falco_peregrinus-0ea3b191.webp",
@@ -2378,53 +2425,6 @@
         "v3_top_confidence": 0.1683,
         "perch_top_label": "Hirundo rustica_Barn Swallow",
         "perch_top_confidence": 0.0592,
-        "photo": true
-    },
-    {
-        "name": "Graylag Goose",
-        "he_name": "\u05d0\u05d5\u05d5\u05d6 \u05d0\u05e4\u05d5\u05e8",
-        "image": "img/anser_anser-22bb8805.webp",
-        "credit": {
-            "url": "https://commons.wikimedia.org/wiki/File:Greylag_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg",
-            "license": "CC BY-SA 3.0"
-        },
-        "audio": "audio/anser_anser.mp3",
-        "last_seen": "2026-12-24T05:22:00",
-        "week_count": 0,
-        "v2_confidence": 0.8895,
-        "badges": [
-            {
-                "i": "\u2753",
-                "en": "Low confidence",
-                "he": "\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e0\u05de\u05d5\u05da"
-            },
-            {
-                "i": "\u2708\ufe0f",
-                "en": "Migrant",
-                "he": "\u05d7\u05d5\u05dc\u05e4\u05ea"
-            },
-            {
-                "i": "\ud83c\udf0a",
-                "en": "Waterbird",
-                "he": "\u05e6\u05d9\u05e4\u05d5\u05e8 \u05de\u05d9\u05dd"
-            }
-        ],
-        "v3_confidence": 0.004,
-        "perch_confidence": 0.0395,
-        "v3_agrees": false,
-        "perch_agrees": false,
-        "second_opinion": null,
-        "sci": "Anser anser",
-        "order": "Anseriformes",
-        "family": "Anatidae",
-        "local": 13,
-        "residency": "migrant",
-        "dawn_frac": 0.0667,
-        "dawn_total": 15,
-        "v3_top_label": "Tachymarptis melba_Alpine Swift",
-        "v3_top_confidence": 0.078,
-        "perch_top_label": "Phasianus colchicus_Common Pheasant",
-        "perch_top_confidence": 0.3889,
         "photo": true
     },
     {
